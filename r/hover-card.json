@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "hover-card",
+  "dependencies": [
+    "@ui-sdk/core@0.1.0-beta.17",
+    "@ui-sdk/react@0.1.0-beta.17",
+    "cn@^0.5.0"
+  ],
+  "files": [
+    {
+      "path": "registry/base-nova/ui/hover-card.tsx",
+      "content": "\"use client\"\n\nimport {\n  HoverCard as HoverCardRoot,\n  HoverCardContent as HoverCardPopup,\n  HoverCardTrigger as HoverCardTriggerPart,\n} from \"@ui-sdk/react/hover-card\"\nimport type * as React from \"react\"\n\nimport { cn } from \"cn\"\n\nfunction HoverCard({ ...props }: React.ComponentProps<typeof HoverCardRoot>) {\n  return <HoverCardRoot {...props} />\n}\n\nfunction HoverCardTrigger({ ...props }: React.ComponentProps<typeof HoverCardTriggerPart>) {\n  return <HoverCardTriggerPart {...props} />\n}\n\nfunction HoverCardContent({\n  className,\n  side = \"bottom\",\n  sideOffset = 4,\n  align = \"center\",\n  alignOffset = 4,\n  ...props\n}: React.ComponentProps<typeof HoverCardPopup>) {\n  return (\n    <HoverCardPopup\n      align={align}\n      alignOffset={alignOffset}\n      side={side}\n      sideOffset={sideOffset}\n      className={cn(\n        \"z-50 w-64 origin-(--transform-origin) rounded-lg bg-popover p-2.5 text-sm text-popover-foreground shadow-md ring-1 ring-foreground/10 outline-hidden duration-100 data-[side=bottom]:slide-in-from-top-2 data-[side=left]:slide-in-from-right-2 data-[side=right]:slide-in-from-left-2 data-[side=top]:slide-in-from-bottom-2 data-open:animate-in data-open:fade-in-0 data-open:zoom-in-95 data-closed:animate-out data-closed:fade-out-0 data-closed:zoom-out-95\",\n        className\n      )}\n      {...props}\n    />\n  )\n}\n\nexport { HoverCard, HoverCardTrigger, HoverCardContent }\n",
+      "type": "registry:ui"
+    }
+  ],
+  "type": "registry:ui"
+}

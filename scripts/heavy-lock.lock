@@ -1,0 +1,5 @@
+# Vendored from deanjstone/machine-room scripts/heavy-lock.sh. Never edit the script here: run
+# scripts/sync-heavy-lock.sh from the source repo against this repo, which rewrites it and this
+# lock. A test of this repo fails on a copy that differs from the sha256 below.
+source deanjstone/machine-room 81dc7454c3259e14264ca404c2222cc5eb9741a6
+5df8b5d8bc25782a395a47617ea50391ab4cf488586208c40792df43677540e9  heavy-lock.sh

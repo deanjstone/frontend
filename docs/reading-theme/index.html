@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>reading-theme demo</title>
+    <script>
+      (function () {
+        var d = document,
+          r = d.documentElement,
+          n = "ds-reading-theme",
+          themes = ["light", "sepia", "dark", "night"],
+          raw = null
+        try {
+          var m = d.cookie.match(new RegExp("(?:^|; )" + n + "=([^;]*)"))
+          if (m) raw = decodeURIComponent(m[1])
+        } catch (e) {
+          raw = null
+        }
+        if (raw === null) {
+          try {
+            raw = localStorage.getItem(n)
+          } catch (e) {
+            raw = null
+          }
+        }
+        if (raw && themes.indexOf(raw) > -1) {
+          r.setAttribute("data-reading-theme", raw)
+        }
+        window.__readingThemeAtParse = r.getAttribute("data-reading-theme")
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="./demo.tsx"></script>
+  </body>
+</html>

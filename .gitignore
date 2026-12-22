@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.vscode/settings.json
+
+# Impeccable's per-session design-hook cache. Machine-local and keyed by
+# session id, so it must never be committed. It was only ever excluded via
+# .git/info/exclude, which is not shared — every other clone saw it as
+# untracked noise. The design.json sidecar beside it IS tracked.
+.impeccable/hook.cache.json
+
+# Curve-geometry gate evidence (design-system#143)
+geometry-gate-out/
+
+# Drift canary streak (frontend#237): restored from the Actions cache, never committed
+.drift-canary-state/

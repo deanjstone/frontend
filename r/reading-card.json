@@ -1,0 +1,18 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "reading-card",
+  "dependencies": [
+    "cn@^0.5.0"
+  ],
+  "registryDependencies": [
+    "deanjstone/frontend/theme"
+  ],
+  "files": [
+    {
+      "path": "registry/base-nova/ui/reading-card.tsx",
+      "content": "import * as React from \"react\"\n\nimport { cn } from \"cn\"\n\n// The sheet an article is read on. The reading theme on the root paints its colours; the card\n// keeps the top and side padding equal so the first line never sits further in than the sides.\nfunction ReadingCard({ className, ...props }: React.ComponentProps<\"div\">) {\n  return (\n    <div\n      data-slot=\"reading-card\"\n      className={cn(\n        \"reading-card max-w-none rounded-lg border border-border bg-background px-4 pt-4 pb-6 leading-[1.75] text-foreground sm:px-6 sm:pt-6\",\n        className,\n      )}\n      {...props}\n    />\n  )\n}\n\nexport { ReadingCard }\n",
+      "type": "registry:ui"
+    }
+  ],
+  "type": "registry:ui"
+}

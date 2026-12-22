@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "reading-theme-preference",
+  "registryDependencies": [
+    "deanjstone/frontend/theme-preference"
+  ],
+  "files": [
+    {
+      "path": "registry/lib/reading-theme-preference.ts",
+      "content": "// The visitor's reading theme: Light, Sepia, Dark or Night, applied to <html> as\n// data-reading-theme=\"<name>\". It is a separate choice from the app theme, stored per\n// device under its own cookie, with localStorage as the fallback, and shared the same way\n// as the theme and font choices. With no stored choice no attribute is set, so an app that\n// never opts in is exactly the page it was. The colours are the `theme-reading` item.\n\nimport {\n  readStoredValue,\n  writeStoredValue,\n  type PreferenceEnvironment,\n  type WriteOptions,\n} from \"@/lib/theme-preference\"\n\nexport const READING_THEMES = [\"light\", \"sepia\", \"dark\", \"night\"] as const\n\nexport type ReadingTheme = (typeof READING_THEMES)[number]\n\nexport const DEFAULT_READING_THEME = null\nexport const READING_THEME_COOKIE_NAME = \"ds-reading-theme\"\n\nconst isReadingTheme = (value: string): value is ReadingTheme =>\n  (READING_THEMES as readonly string[]).includes(value)\n\nexport const parseReadingTheme = (raw: string | null | undefined): ReadingTheme | null =>\n  raw && isReadingTheme(raw) ? raw : null\n\nexport const readReadingTheme = (environment: PreferenceEnvironment = {}) =>\n  parseReadingTheme(readStoredValue(READING_THEME_COOKIE_NAME, environment))\n\nexport const writeReadingTheme = (theme: ReadingTheme, options: WriteOptions = {}) =>\n  writeStoredValue(READING_THEME_COOKIE_NAME, theme, options)\n\nexport type ApplyReadingThemeOptions = {\n  /** Defaults to `document.documentElement`. */\n  root?: HTMLElement\n}\n\nexport function applyReadingTheme(\n  theme: ReadingTheme | null,\n  { root = document.documentElement }: ApplyReadingThemeOptions = {},\n) {\n  if (theme === null) root.removeAttribute(\"data-reading-theme\")\n  else root.setAttribute(\"data-reading-theme\", theme)\n}\n\nexport function setReadingTheme(\n  theme: ReadingTheme | null,\n  { root, ...options }: WriteOptions & ApplyReadingThemeOptions = {},\n) {\n  writeStoredValue(READING_THEME_COOKIE_NAME, theme ?? \"\", options)\n  applyReadingTheme(theme, { root })\n}\n\n/**\n * Inline script for <head>, run before first paint so the page never flashes another\n * reading theme. Plain ES5 because the oldest consumers cannot parse more. Hosts under a\n * strict CSP serve it as a same-origin file instead of inlining it.\n */\nexport const readingThemeInitScript = () =>\n  `(function(){var d=document,r=d.documentElement,n=${JSON.stringify(READING_THEME_COOKIE_NAME)},` +\n  `themes=${JSON.stringify(READING_THEMES)},raw=null;` +\n  `try{var m=d.cookie.match(new RegExp(\"(?:^|; )\"+n+\"=([^;]*)\"));if(m)raw=decodeURIComponent(m[1])}catch(e){raw=null}` +\n  `if(raw===null){try{raw=localStorage.getItem(n)}catch(e){raw=null}}` +\n  `if(raw&&themes.indexOf(raw)>-1){r.setAttribute(\"data-reading-theme\",raw)}` +\n  `})();`\n",
+      "type": "registry:lib"
+    }
+  ],
+  "type": "registry:lib"
+}

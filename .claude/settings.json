@@ -1,0 +1,15 @@
+{
+  "theme": "custom:design-system",
+  "extraKnownMarketplaces": {
+    "impeccable": {
+      "source": {
+        "source": "github",
+        "repo": "pbakaus/impeccable"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "impeccable@impeccable": true,
+    "design@synced": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "link-pill-snapshot",
+  "generator": {
+    "hash": "43ed315e9879d5708df521d05c7cd309456e5b89b93a493f5c80be52d13f7ee2",
+    "files": {
+      "scripts/stamp/update-snapshots.mjs": "3dd4c5c4309ce982efe3bfa81652d39b1a29a210e9cc467cff68143e758cfbd8",
+      "test/link-pill-html.test.ts": "e8cebf9d6132ad7667ba1f8d132cb3bb762bfe44fb1d4d27d6e22fd1bb2b875a"
+    }
+  },
+  "input": {
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "files": {}
+  },
+  "output": {
+    "hash": "280c1cf75fe603f569e519875b75066552540c8136579e0e29fda458a86bc606",
+    "files": {
+      "test/__snapshots__/link-pill-html.test.ts.snap": "283a6c7cc40120c8976561d7588dd75a7a9cb81d19d6aabd7c9ce19adc7cfb2d"
+    }
+  },
+  "pins": {
+    "vitest": "5.0.3"
+  }
+}

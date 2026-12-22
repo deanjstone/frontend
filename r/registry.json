@@ -1,0 +1,3291 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "frontend",
+  "homepage": "https://github.com/deanjstone/frontend",
+  "items": [
+    {
+      "name": "theme",
+      "type": "registry:theme",
+      "cssVars": {
+        "theme": {
+          "radius-sm": "calc(var(--radius) - 4px)",
+          "radius-md": "calc(var(--radius) - 2px)",
+          "radius-lg": "var(--radius)",
+          "radius-xl": "calc(var(--radius) + 4px)",
+          "radius-2xl": "calc(var(--radius) + 8px)",
+          "radius-3xl": "calc(var(--radius) + 12px)",
+          "font-sans": "var(--font-sans-stack)",
+          "text-3xs": "0.6875rem",
+          "text-3xs--line-height": "0.875rem",
+          "text-2xs": "0.75rem",
+          "text-2xs--line-height": "1rem",
+          "text-xs": "0.8125rem",
+          "text-xs--line-height": "1.0625rem",
+          "text-sm": "0.875rem",
+          "text-sm--line-height": "1.1875rem",
+          "text-base": "1rem",
+          "text-base--line-height": "1.4375rem",
+          "text-lg": "1.125rem",
+          "text-lg--line-height": "1.4375rem",
+          "text-xl": "1.3125rem",
+          "text-xl--line-height": "1.75rem",
+          "text-2xl": "1.625rem",
+          "text-2xl--line-height": "2rem",
+          "text-3xl": "1.875rem",
+          "text-3xl--line-height": "2.25rem",
+          "color-sidebar": "var(--sidebar)",
+          "color-sidebar-foreground": "var(--sidebar-foreground)",
+          "color-sidebar-primary": "var(--sidebar-primary)",
+          "color-sidebar-primary-foreground": "var(--sidebar-primary-foreground)",
+          "color-sidebar-accent": "var(--sidebar-accent)",
+          "color-sidebar-accent-foreground": "var(--sidebar-accent-foreground)",
+          "color-sidebar-border": "var(--sidebar-border)",
+          "color-sidebar-ring": "var(--sidebar-ring)",
+          "color-surface-0": "var(--surface-0)",
+          "color-surface-1": "var(--surface-1)",
+          "color-surface-2": "var(--surface-2)",
+          "color-surface-3": "var(--surface-3)",
+          "color-surface-4": "var(--surface-4)",
+          "color-surface-5": "var(--surface-5)",
+          "color-surface-border": "var(--surface-border)",
+          "color-surface-border-light": "var(--surface-border-light)",
+          "color-accent-orchid-1": "var(--accent-orchid-1)",
+          "color-accent-orchid-2": "var(--accent-orchid-2)",
+          "color-accent-orchid-1-dark": "var(--accent-orchid-1-dark)",
+          "color-accent-nebula-1": "var(--accent-nebula-1)",
+          "color-accent-nebula-2": "var(--accent-nebula-2)",
+          "color-accent-nebula-1-dark": "var(--accent-nebula-1-dark)",
+          "color-accent-lagoon-1": "var(--accent-lagoon-1)",
+          "color-accent-lagoon-2": "var(--accent-lagoon-2)",
+          "color-accent-lagoon-1-dark": "var(--accent-lagoon-1-dark)",
+          "color-accent-garnet-1": "var(--accent-garnet-1)",
+          "color-accent-garnet-2": "var(--accent-garnet-2)",
+          "color-accent-garnet-1-dark": "var(--accent-garnet-1-dark)",
+          "animate-pulse-slow": "pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite",
+          "animate-fade-in": "fadeIn 0.3s ease-out",
+          "animate-slide-up": "slideUp 0.3s ease-out",
+          "color-success": "var(--success)",
+          "color-success-foreground": "var(--success-foreground)",
+          "color-warning": "var(--warning)",
+          "color-warning-foreground": "var(--warning-foreground)",
+          "color-unreachable": "var(--unreachable)",
+          "color-unreachable-foreground": "var(--unreachable-foreground)",
+          "color-critical": "var(--critical)",
+          "color-critical-foreground": "var(--critical-foreground)",
+          "color-primary-text": "var(--primary-text)"
+        },
+        "light": {
+          "radius": "0.625rem",
+          "background": "#f5f7f8",
+          "foreground": "#241523",
+          "card": "#f5f7f8",
+          "card-foreground": "#241523",
+          "popover": "#f5f7f8",
+          "popover-foreground": "#241523",
+          "primary": "#0a6f75",
+          "primary-foreground": "#fffaff",
+          "secondary": "#e4ecf2",
+          "secondary-foreground": "#241523",
+          "muted": "#e8eff4",
+          "muted-foreground": "#6f6873",
+          "accent": "#d8e4ee",
+          "accent-foreground": "#241523",
+          "destructive": "#c10007",
+          "destructive-foreground": "#f5f7f8",
+          "border": "#cdd4dc",
+          "input": "#8d8e9a",
+          "ring": "#2672af",
+          "chart-1": "#0a6f75",
+          "chart-2": "oklch(59.6% 0.145 163.225)",
+          "chart-3": "oklch(55.5% 0.163 48.998)",
+          "chart-4": "oklch(51.1% 0.262 276.966)",
+          "chart-5": "oklch(54.6% 0.245 262.881)",
+          "sidebar": "#e4ecf2",
+          "sidebar-foreground": "#241523",
+          "sidebar-primary": "#0a6f75",
+          "sidebar-primary-foreground": "#fffaff",
+          "sidebar-accent": "#d8e4ee",
+          "sidebar-accent-foreground": "#241523",
+          "sidebar-border": "#cdd2d9",
+          "sidebar-ring": "#2672af",
+          "surface-0": "#06060a",
+          "surface-1": "#0c0c14",
+          "surface-2": "#13131e",
+          "surface-3": "#1a1a28",
+          "surface-4": "#222233",
+          "surface-5": "#2a2a3d",
+          "surface-border": "#2a2a3d",
+          "surface-border-light": "#72729c",
+          "accent-orchid-1": "#a21caf",
+          "accent-orchid-2": "#4338ca",
+          "accent-orchid-1-dark": "#f0abfc",
+          "accent-nebula-1": "#0369a1",
+          "accent-nebula-2": "#6d28d9",
+          "accent-nebula-1-dark": "#7dd3fc",
+          "accent-lagoon-1": "#134e4a",
+          "accent-lagoon-2": "#0e7490",
+          "accent-lagoon-1-dark": "#5eead4",
+          "accent-garnet-1": "#881337",
+          "accent-garnet-2": "#e11d48",
+          "accent-garnet-1-dark": "#fda4af",
+          "glass-blur": "12px",
+          "glass-opacity": "80%",
+          "glass-saturation": "1.14",
+          "app-scrollbar-width": "8px",
+          "app-scrollbar-thumb": "rgb(217 217 217)",
+          "app-scrollbar-thumb-hover": "rgb(191 191 191)",
+          "app-titlebar-height": "52px",
+          "app-titlebar-inset-top": "0px",
+          "app-titlebar-inset-left": "calc(env(safe-area-inset-left, 0px) + 0.75rem)",
+          "app-titlebar-inset-right": "calc(env(safe-area-inset-right, 0px) + 0.75rem)",
+          "app-titlebar-native-controls-inset": "0px",
+          "safe-t": "env(safe-area-inset-top, 0px)",
+          "safe-r": "env(safe-area-inset-right, 0px)",
+          "safe-b": "env(safe-area-inset-bottom, 0px)",
+          "safe-l": "env(safe-area-inset-left, 0px)",
+          "gutter": "1rem",
+          "corner-clear": "1.3rem",
+          "edge-x": "max(var(--gutter), var(--safe-l))",
+          "edge-x-end": "max(var(--gutter), var(--safe-r))",
+          "edge-b": "max(0.5rem, calc(var(--safe-b) - 12px))",
+          "scroll-pad-top": "0px",
+          "scroll-pad-bottom": "0px",
+          "surface-grain": "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E\")",
+          "surface-grain-size": "256px 256px",
+          "glass-surface": "rgba(232, 233, 235, 0.74)",
+          "glass-fallback": "#e8eff4",
+          "success": "#137333",
+          "success-foreground": "#fffaff",
+          "warning": "#8a5300",
+          "warning-foreground": "#fffaff",
+          "unreachable": "#b04400",
+          "unreachable-foreground": "#fffaff",
+          "critical": "#c10007",
+          "critical-foreground": "#fffaff",
+          "primary-text": "#0a6f75"
+        },
+        "dark": {
+          "background": "#17212b",
+          "foreground": "#fffaff",
+          "card": "#17212b",
+          "card-foreground": "#fffaff",
+          "popover": "#17212b",
+          "popover-foreground": "#fffaff",
+          "primary": "#5bd0d6",
+          "primary-foreground": "#241523",
+          "secondary": "#293f52",
+          "secondary-foreground": "#fffaff",
+          "muted": "#233544",
+          "muted-foreground": "#a2a7b0",
+          "accent": "#324e66",
+          "accent-foreground": "#fffaff",
+          "destructive": "#ff6467",
+          "destructive-foreground": "#17212b",
+          "border": "#405567",
+          "input": "#566d80",
+          "ring": "#70b9ee",
+          "chart-1": "#5bd0d6",
+          "chart-2": "oklch(76.5% 0.177 163.223)",
+          "chart-3": "oklch(82.8% 0.189 84.429)",
+          "chart-4": "oklch(78.5% 0.115 274.713)",
+          "chart-5": "oklch(70.7% 0.165 254.624)",
+          "sidebar": "#1e2d3b",
+          "sidebar-foreground": "#fffaff",
+          "sidebar-primary": "#5bd0d6",
+          "sidebar-primary-foreground": "#241523",
+          "sidebar-accent": "#324e66",
+          "sidebar-accent-foreground": "#fffaff",
+          "sidebar-border": "#6d757f",
+          "sidebar-ring": "#70b9ee",
+          "surface-0": "#06060a",
+          "surface-1": "#0c0c14",
+          "surface-2": "#13131e",
+          "surface-3": "#1a1a28",
+          "surface-4": "#222233",
+          "surface-5": "#2a2a3d",
+          "surface-border": "#2a2a3d",
+          "surface-border-light": "#72729c",
+          "glass-blur": "16px",
+          "glass-saturation": "1.08",
+          "app-scrollbar-thumb": "var(--color-surface-4)",
+          "app-scrollbar-thumb-hover": "var(--color-surface-5)",
+          "glass-surface": "rgba(65, 72, 81, 0.74)",
+          "glass-fallback": "#233544",
+          "success": "#4ade80",
+          "success-foreground": "#241523",
+          "warning": "#fbbf24",
+          "warning-foreground": "#241523",
+          "unreachable": "#fb923c",
+          "unreachable-foreground": "#241523",
+          "critical": "#ff7a7e",
+          "critical-foreground": "#241523",
+          "primary-text": "#5bd0d6"
+        }
+      },
+      "css": {
+        ":root": {
+          "--font-sans-stack": "\"IBM Plex Sans Variable\", \"IBM Plex Sans\", ui-sans-serif, system-ui, sans-serif",
+          "color-scheme": "light"
+        },
+        ".dark": {
+          "color-scheme": "dark"
+        },
+        "@custom-variant wco (&:is(.wco, .wco *))": {},
+        "[data-theme=\"default\"]": {
+          "--background": "#fcfcfc",
+          "--foreground": "#27272a",
+          "--card": "#ffffff",
+          "--card-foreground": "#27272a",
+          "--popover": "#fcfcfc",
+          "--popover-foreground": "#27272a",
+          "--primary": "#1b4ed8",
+          "--primary-foreground": "#ffffff",
+          "--secondary": "#fafafa",
+          "--secondary-foreground": "#27272a",
+          "--muted": "#f4f4f5",
+          "--muted-foreground": "#6f6f79",
+          "--accent": "#f4f4f5",
+          "--accent-foreground": "#27272a",
+          "--destructive": "#c10007",
+          "--destructive-foreground": "#fcfcfc",
+          "--border": "#e4e4e7",
+          "--input": "#929296",
+          "--ring": "#1b4ed8",
+          "--chart-1": "#1b4ed8",
+          "--chart-2": "oklch(59.6% 0.145 163.225)",
+          "--chart-3": "oklch(55.5% 0.163 48.998)",
+          "--chart-4": "oklch(51.1% 0.262 276.966)",
+          "--chart-5": "oklch(54.6% 0.245 262.881)",
+          "--sidebar": "#fafafa",
+          "--sidebar-foreground": "#27272a",
+          "--sidebar-primary": "#1b4ed8",
+          "--sidebar-primary-foreground": "#ffffff",
+          "--sidebar-accent": "#f4f4f5",
+          "--sidebar-accent-foreground": "#27272a",
+          "--sidebar-border": "#e4e4e7",
+          "--sidebar-ring": "#1b4ed8",
+          "--glass-surface": "rgba(255, 255, 255, 0.74)",
+          "--glass-fallback": "#f4f4f5",
+          "--primary-text": "#1b4ed8"
+        },
+        "[data-theme=\"default\"].dark": {
+          "--background": "#0a0a0a",
+          "--foreground": "#f5f5f5",
+          "--card": "#111111",
+          "--card-foreground": "#f5f5f5",
+          "--popover": "#0a0a0a",
+          "--popover-foreground": "#f5f5f5",
+          "--primary": "#346bf1",
+          "--primary-foreground": "#ffffff",
+          "--secondary": "#111111",
+          "--secondary-foreground": "#f5f5f5",
+          "--muted": "#1a1b1b",
+          "--muted-foreground": "#838383",
+          "--accent": "#141414",
+          "--accent-foreground": "#f5f5f5",
+          "--destructive": "#ff6467",
+          "--destructive-foreground": "#0a0a0a",
+          "--border": "#191919",
+          "--input": "#616161",
+          "--ring": "#346bf1",
+          "--chart-1": "#346bf1",
+          "--chart-2": "oklch(76.5% 0.177 163.223)",
+          "--chart-3": "oklch(82.8% 0.189 84.429)",
+          "--chart-4": "oklch(78.5% 0.115 274.713)",
+          "--chart-5": "oklch(70.7% 0.165 254.624)",
+          "--sidebar": "#000000",
+          "--sidebar-foreground": "#f1f3f7",
+          "--sidebar-primary": "#346bf1",
+          "--sidebar-primary-foreground": "#ffffff",
+          "--sidebar-accent": "#141414",
+          "--sidebar-accent-foreground": "#f5f5f5",
+          "--sidebar-border": "#141414",
+          "--sidebar-ring": "#346bf1",
+          "--glass-surface": "rgba(17, 17, 17, 0.74)",
+          "--glass-fallback": "#1a1b1b",
+          "--primary-text": "#4275f1"
+        },
+        "[data-theme=\"t3-chat\"]": {
+          "--background": "#fdf7fd",
+          "--foreground": "#501854",
+          "--card": "#faf3fb",
+          "--card-foreground": "#501854",
+          "--popover": "#fdf7fd",
+          "--popover-foreground": "#501854",
+          "--primary": "#db2777",
+          "--primary-foreground": "#ffffff",
+          "--secondary": "#f1c4e6",
+          "--secondary-foreground": "#77347c",
+          "--muted": "#f3e6f5",
+          "--muted-foreground": "#8d1255",
+          "--accent": "#eccfe3",
+          "--accent-foreground": "#501854",
+          "--destructive": "#9d174d",
+          "--destructive-foreground": "#fdf7fd",
+          "--border": "#eee1ed",
+          "--input": "#ac7fa7",
+          "--ring": "#db2777",
+          "--chart-1": "#db2777",
+          "--chart-2": "oklch(59.6% 0.145 163.225)",
+          "--chart-3": "oklch(55.5% 0.163 48.998)",
+          "--chart-4": "oklch(51.1% 0.262 276.966)",
+          "--chart-5": "oklch(54.6% 0.245 262.881)",
+          "--sidebar": "#f2e1f4",
+          "--sidebar-foreground": "#454554",
+          "--sidebar-primary": "#db2777",
+          "--sidebar-primary-foreground": "#ffffff",
+          "--sidebar-accent": "#eccfe3",
+          "--sidebar-accent-foreground": "#501854",
+          "--sidebar-border": "#eceae9",
+          "--sidebar-ring": "#db2777",
+          "--glass-surface": "rgba(255, 255, 255, 0.74)",
+          "--glass-fallback": "#f3e6f5",
+          "--primary-text": "#d12675"
+        },
+        "[data-theme=\"t3-chat\"].dark": {
+          "--background": "#1f1a24",
+          "--foreground": "#f9f8fb",
+          "--card": "#29232d",
+          "--card-foreground": "#f9f8fb",
+          "--popover": "#1f1a24",
+          "--popover-foreground": "#f9f8fb",
+          "--primary": "#a3004c",
+          "--primary-foreground": "#fbd0e8",
+          "--secondary": "#362d3d",
+          "--secondary-foreground": "#d4c7e1",
+          "--muted": "#29232d",
+          "--muted-foreground": "#e7d0dd",
+          "--accent": "#463753",
+          "--accent-foreground": "#f9f8fb",
+          "--destructive": "#fbd0e8",
+          "--destructive-foreground": "#1f1a24",
+          "--border": "#27242c",
+          "--input": "#766c73",
+          "--ring": "#db2777",
+          "--chart-1": "#a3004c",
+          "--chart-2": "oklch(76.5% 0.177 163.223)",
+          "--chart-3": "oklch(82.8% 0.189 84.429)",
+          "--chart-4": "oklch(78.5% 0.115 274.713)",
+          "--chart-5": "oklch(70.7% 0.165 254.624)",
+          "--sidebar": "#171018",
+          "--sidebar-foreground": "#f4f4f5",
+          "--sidebar-primary": "#a3004c",
+          "--sidebar-primary-foreground": "#fbd0e8",
+          "--sidebar-accent": "#463753",
+          "--sidebar-accent-foreground": "#f9f8fb",
+          "--sidebar-border": "#322028",
+          "--sidebar-ring": "#db2777",
+          "--glass-surface": "rgba(16, 10, 14, 0.74)",
+          "--glass-fallback": "#29232d",
+          "--primary-text": "#ca709b"
+        },
+        "[data-theme=\"grove\"]": {
+          "--background": "#f3f7f4",
+          "--foreground": "#241523",
+          "--card": "#f3f7f4",
+          "--card-foreground": "#241523",
+          "--popover": "#f3f7f4",
+          "--popover-foreground": "#241523",
+          "--primary": "#8f6410",
+          "--primary-foreground": "#fffaff",
+          "--secondary": "#e2ede7",
+          "--secondary-foreground": "#241523",
+          "--muted": "#e6f0ea",
+          "--muted-foreground": "#6d686e",
+          "--accent": "#d5e6dd",
+          "--accent-foreground": "#241523",
+          "--destructive": "#c10007",
+          "--destructive-foreground": "#f3f7f4",
+          "--border": "#cbd5d1",
+          "--input": "#8b8f90",
+          "--ring": "#1b7d50",
+          "--chart-1": "#8f6410",
+          "--chart-2": "oklch(59.6% 0.145 163.225)",
+          "--chart-3": "oklch(55.5% 0.163 48.998)",
+          "--chart-4": "oklch(51.1% 0.262 276.966)",
+          "--chart-5": "oklch(54.6% 0.245 262.881)",
+          "--sidebar": "#e2ede7",
+          "--sidebar-foreground": "#241523",
+          "--sidebar-primary": "#8f6410",
+          "--sidebar-primary-foreground": "#fffaff",
+          "--sidebar-accent": "#d5e6dd",
+          "--sidebar-accent-foreground": "#241523",
+          "--sidebar-border": "#cbd3d0",
+          "--sidebar-ring": "#1b7d50",
+          "--glass-surface": "rgba(231, 233, 232, 0.74)",
+          "--glass-fallback": "#e6f0ea",
+          "--primary-text": "#8f6410"
+        },
+        "[data-theme=\"grove\"].dark": {
+          "--background": "#1b2821",
+          "--foreground": "#fffaff",
+          "--card": "#1b2821",
+          "--card-foreground": "#fffaff",
+          "--popover": "#1b2821",
+          "--popover-foreground": "#fffaff",
+          "--primary": "#e3b34e",
+          "--primary-foreground": "#241523",
+          "--secondary": "#2a4b39",
+          "--secondary-foreground": "#fffaff",
+          "--muted": "#253e31",
+          "--muted-foreground": "#acb2b0",
+          "--accent": "#325c46",
+          "--accent-foreground": "#fffaff",
+          "--destructive": "#ff6668",
+          "--destructive-foreground": "#1b2821",
+          "--border": "#415f4f",
+          "--input": "#547664",
+          "--ring": "#69d69a",
+          "--chart-1": "#e3b34e",
+          "--chart-2": "oklch(76.5% 0.177 163.223)",
+          "--chart-3": "oklch(82.8% 0.189 84.429)",
+          "--chart-4": "oklch(78.5% 0.115 274.713)",
+          "--chart-5": "oklch(70.7% 0.165 254.624)",
+          "--sidebar": "#21362b",
+          "--sidebar-foreground": "#fffaff",
+          "--sidebar-primary": "#e3b34e",
+          "--sidebar-primary-foreground": "#241523",
+          "--sidebar-accent": "#325c46",
+          "--sidebar-accent-foreground": "#fffaff",
+          "--sidebar-border": "#6f7a75",
+          "--sidebar-ring": "#69d69a",
+          "--glass-surface": "rgba(68, 77, 73, 0.74)",
+          "--glass-fallback": "#253e31",
+          "--primary-text": "#e3b34e"
+        },
+        "[data-theme=\"ocean\"]": {
+          "--background": "#f5f7f8",
+          "--foreground": "#241523",
+          "--card": "#f5f7f8",
+          "--card-foreground": "#241523",
+          "--popover": "#f5f7f8",
+          "--popover-foreground": "#241523",
+          "--primary": "#0a6f75",
+          "--primary-foreground": "#fffaff",
+          "--secondary": "#e4ecf2",
+          "--secondary-foreground": "#241523",
+          "--muted": "#e8eff4",
+          "--muted-foreground": "#6f6873",
+          "--accent": "#d8e4ee",
+          "--accent-foreground": "#241523",
+          "--destructive": "#c10007",
+          "--destructive-foreground": "#f5f7f8",
+          "--border": "#cdd4dc",
+          "--input": "#8d8e9a",
+          "--ring": "#2672af",
+          "--chart-1": "#0a6f75",
+          "--chart-2": "oklch(59.6% 0.145 163.225)",
+          "--chart-3": "oklch(55.5% 0.163 48.998)",
+          "--chart-4": "oklch(51.1% 0.262 276.966)",
+          "--chart-5": "oklch(54.6% 0.245 262.881)",
+          "--sidebar": "#e4ecf2",
+          "--sidebar-foreground": "#241523",
+          "--sidebar-primary": "#0a6f75",
+          "--sidebar-primary-foreground": "#fffaff",
+          "--sidebar-accent": "#d8e4ee",
+          "--sidebar-accent-foreground": "#241523",
+          "--sidebar-border": "#cdd2d9",
+          "--sidebar-ring": "#2672af",
+          "--glass-surface": "rgba(232, 233, 235, 0.74)",
+          "--glass-fallback": "#e8eff4",
+          "--primary-text": "#0a6f75"
+        },
+        "[data-theme=\"ocean\"].dark": {
+          "--background": "#17212b",
+          "--foreground": "#fffaff",
+          "--card": "#17212b",
+          "--card-foreground": "#fffaff",
+          "--popover": "#17212b",
+          "--popover-foreground": "#fffaff",
+          "--primary": "#5bd0d6",
+          "--primary-foreground": "#241523",
+          "--secondary": "#293f52",
+          "--secondary-foreground": "#fffaff",
+          "--muted": "#233544",
+          "--muted-foreground": "#a2a7b0",
+          "--accent": "#324e66",
+          "--accent-foreground": "#fffaff",
+          "--destructive": "#ff6467",
+          "--destructive-foreground": "#17212b",
+          "--border": "#405567",
+          "--input": "#566d80",
+          "--ring": "#70b9ee",
+          "--chart-1": "#5bd0d6",
+          "--chart-2": "oklch(76.5% 0.177 163.223)",
+          "--chart-3": "oklch(82.8% 0.189 84.429)",
+          "--chart-4": "oklch(78.5% 0.115 274.713)",
+          "--chart-5": "oklch(70.7% 0.165 254.624)",
+          "--sidebar": "#1e2d3b",
+          "--sidebar-foreground": "#fffaff",
+          "--sidebar-primary": "#5bd0d6",
+          "--sidebar-primary-foreground": "#241523",
+          "--sidebar-accent": "#324e66",
+          "--sidebar-accent-foreground": "#fffaff",
+          "--sidebar-border": "#6d757f",
+          "--sidebar-ring": "#70b9ee",
+          "--glass-surface": "rgba(65, 72, 81, 0.74)",
+          "--glass-fallback": "#233544",
+          "--primary-text": "#5bd0d6"
+        },
+        "[data-theme=\"ember\"]": {
+          "--background": "#f9f7f5",
+          "--foreground": "#241523",
+          "--card": "#f9f7f5",
+          "--card-foreground": "#241523",
+          "--popover": "#f9f7f5",
+          "--popover-foreground": "#241523",
+          "--primary": "#b23535",
+          "--primary-foreground": "#fffaff",
+          "--secondary": "#f3eae5",
+          "--secondary-foreground": "#241523",
+          "--muted": "#f4ede9",
+          "--muted-foreground": "#73686e",
+          "--accent": "#eee0d9",
+          "--accent-foreground": "#241523",
+          "--destructive": "#c10007",
+          "--destructive-foreground": "#f9f7f5",
+          "--border": "#ddd2ce",
+          "--input": "#9a8c8d",
+          "--ring": "#ae552a",
+          "--chart-1": "#b23535",
+          "--chart-2": "oklch(59.6% 0.145 163.225)",
+          "--chart-3": "oklch(55.5% 0.163 48.998)",
+          "--chart-4": "oklch(51.1% 0.262 276.966)",
+          "--chart-5": "oklch(54.6% 0.245 262.881)",
+          "--sidebar": "#f3eae5",
+          "--sidebar-foreground": "#241523",
+          "--sidebar-primary": "#b23535",
+          "--sidebar-primary-foreground": "#fffaff",
+          "--sidebar-accent": "#eee0d9",
+          "--sidebar-accent-foreground": "#241523",
+          "--sidebar-border": "#dad0ce",
+          "--sidebar-ring": "#ae552a",
+          "--glass-surface": "rgba(236, 233, 233, 0.74)",
+          "--glass-fallback": "#f4ede9",
+          "--primary-text": "#b23535"
+        },
+        "[data-theme=\"ember\"].dark": {
+          "--background": "#291e1a",
+          "--foreground": "#fffaff",
+          "--card": "#291e1a",
+          "--card-foreground": "#fffaff",
+          "--popover": "#291e1a",
+          "--popover-foreground": "#fffaff",
+          "--primary": "#f78a7a",
+          "--primary-foreground": "#241523",
+          "--secondary": "#513728",
+          "--secondary-foreground": "#fffaff",
+          "--muted": "#432e23",
+          "--muted-foreground": "#afa5a2",
+          "--accent": "#644330",
+          "--accent-foreground": "#fffaff",
+          "--destructive": "#ff6467",
+          "--destructive-foreground": "#291e1a",
+          "--border": "#664c3f",
+          "--input": "#816556",
+          "--ring": "#f09a64",
+          "--chart-1": "#f78a7a",
+          "--chart-2": "oklch(76.5% 0.177 163.223)",
+          "--chart-3": "oklch(82.8% 0.189 84.429)",
+          "--chart-4": "oklch(78.5% 0.115 274.713)",
+          "--chart-5": "oklch(70.7% 0.165 254.624)",
+          "--sidebar": "#39281f",
+          "--sidebar-foreground": "#fffaff",
+          "--sidebar-primary": "#f78a7a",
+          "--sidebar-primary-foreground": "#241523",
+          "--sidebar-accent": "#644330",
+          "--sidebar-accent-foreground": "#fffaff",
+          "--sidebar-border": "#7e716e",
+          "--sidebar-ring": "#f09a64",
+          "--glass-surface": "rgba(79, 69, 67, 0.74)",
+          "--glass-fallback": "#432e23",
+          "--primary-text": "#f78a7a"
+        },
+        "[data-theme=\"iris\"]": {
+          "--background": "#f8f7f9",
+          "--foreground": "#241523",
+          "--card": "#f8f7f9",
+          "--card-foreground": "#241523",
+          "--popover": "#f8f7f9",
+          "--popover-foreground": "#241523",
+          "--primary": "#a82c87",
+          "--primary-foreground": "#fffaff",
+          "--secondary": "#edeaf4",
+          "--secondary-foreground": "#241523",
+          "--muted": "#f0edf6",
+          "--muted-foreground": "#716773",
+          "--accent": "#e5e0f0",
+          "--accent-foreground": "#241523",
+          "--destructive": "#c10007",
+          "--destructive-foreground": "#f8f7f9",
+          "--border": "#d6d1de",
+          "--input": "#958b9b",
+          "--ring": "#7253b9",
+          "--chart-1": "#a82c87",
+          "--chart-2": "oklch(59.6% 0.145 163.225)",
+          "--chart-3": "oklch(55.5% 0.163 48.998)",
+          "--chart-4": "oklch(51.1% 0.262 276.966)",
+          "--chart-5": "oklch(54.6% 0.245 262.881)",
+          "--sidebar": "#edeaf4",
+          "--sidebar-foreground": "#241523",
+          "--sidebar-primary": "#a82c87",
+          "--sidebar-primary-foreground": "#fffaff",
+          "--sidebar-accent": "#e5e0f0",
+          "--sidebar-accent-foreground": "#241523",
+          "--sidebar-border": "#d5d0db",
+          "--sidebar-ring": "#7253b9",
+          "--glass-surface": "rgba(235, 233, 237, 0.74)",
+          "--glass-fallback": "#f0edf6",
+          "--primary-text": "#a82c87"
+        },
+        "[data-theme=\"iris\"].dark": {
+          "--background": "#1d1929",
+          "--foreground": "#fffaff",
+          "--card": "#1d1929",
+          "--card-foreground": "#fffaff",
+          "--popover": "#1d1929",
+          "--popover-foreground": "#fffaff",
+          "--primary": "#f099d8",
+          "--primary-foreground": "#241523",
+          "--secondary": "#362d51",
+          "--secondary-foreground": "#fffaff",
+          "--muted": "#2d2643",
+          "--muted-foreground": "#a19cab",
+          "--accent": "#433765",
+          "--accent-foreground": "#fffaff",
+          "--destructive": "#ff6467",
+          "--destructive-foreground": "#1d1929",
+          "--border": "#4d4366",
+          "--input": "#6c6187",
+          "--ring": "#9d7df2",
+          "--chart-1": "#f099d8",
+          "--chart-2": "oklch(76.5% 0.177 163.223)",
+          "--chart-3": "oklch(82.8% 0.189 84.429)",
+          "--chart-4": "oklch(78.5% 0.115 274.713)",
+          "--chart-5": "oklch(70.7% 0.165 254.624)",
+          "--sidebar": "#272139",
+          "--sidebar-foreground": "#fffaff",
+          "--sidebar-primary": "#f099d8",
+          "--sidebar-primary-foreground": "#241523",
+          "--sidebar-accent": "#433765",
+          "--sidebar-accent-foreground": "#fffaff",
+          "--sidebar-border": "#736d7e",
+          "--sidebar-ring": "#9d7df2",
+          "--glass-surface": "rgba(69, 66, 80, 0.74)",
+          "--glass-fallback": "#2d2643",
+          "--primary-text": "#f099d8"
+        },
+        "@keyframes fadeIn": {
+          "from": {
+            "opacity": "0"
+          },
+          "to": {
+            "opacity": "1"
+          }
+        },
+        "@keyframes slideUp": {
+          "from": {
+            "opacity": "0",
+            "transform": "translateY(10px)"
+          },
+          "to": {
+            "opacity": "1",
+            "transform": "translateY(0)"
+          }
+        },
+        "@layer components": {
+          ".card": {
+            "background-color": "var(--color-card)",
+            "color": "var(--color-card-foreground)",
+            "border": "1px solid var(--color-border)",
+            "border-radius": "var(--radius-lg)"
+          },
+          ".card-hover": {
+            "transition": "background-color 0.2s ease, border-color 0.2s ease"
+          },
+          ".dark .card": {
+            "border-color": "var(--color-surface-border)"
+          },
+          "@media (hover: hover)": {
+            ".card-hover:hover": {
+              "background-color": "var(--color-accent)"
+            },
+            ".dark .card-hover:hover": {
+              "background-color": "var(--color-surface-2)",
+              "border-color": "var(--color-surface-border-light)"
+            }
+          },
+          ".btn-primary": {
+            "background-color": "var(--color-primary)",
+            "color": "var(--color-primary-foreground)",
+            "border-radius": "var(--radius-md)"
+          },
+          ".btn-ghost": {
+            "background-color": "transparent",
+            "color": "var(--color-foreground)"
+          },
+          ".btn-ghost:hover": {
+            "background-color": "var(--color-accent)",
+            "color": "var(--color-accent-foreground)"
+          },
+          ".badge": {
+            "display": "inline-flex",
+            "align-items": "center",
+            "border-radius": "9999px",
+            "padding": "0.125rem 0.625rem",
+            "font-size": "0.75rem",
+            "font-weight": "500",
+            "background-color": "var(--color-secondary)",
+            "color": "var(--color-secondary-foreground)"
+          },
+          ".input": {
+            "border": "1px solid var(--color-input)",
+            "border-radius": "var(--radius-md)",
+            "background-color": "transparent"
+          },
+          ".input:focus": {
+            "outline": "none",
+            "box-shadow": "0 0 0 2px var(--color-ring)"
+          },
+          ".btn-gradient": {
+            "background-image": "linear-gradient(115deg, var(--grad-1), var(--grad-2))",
+            "color": "#fff",
+            "border": "none"
+          },
+          ".gradient-orchid": {
+            "--grad-1": "var(--color-accent-orchid-1)",
+            "--grad-2": "var(--color-accent-orchid-2)"
+          },
+          ".gradient-nebula": {
+            "--grad-1": "var(--color-accent-nebula-1)",
+            "--grad-2": "var(--color-accent-nebula-2)"
+          },
+          ".gradient-lagoon": {
+            "--grad-1": "var(--color-accent-lagoon-1)",
+            "--grad-2": "var(--color-accent-lagoon-2)"
+          },
+          ".gradient-garnet": {
+            "--grad-1": "var(--color-accent-garnet-1)",
+            "--grad-2": "var(--color-accent-garnet-2)"
+          }
+        },
+        "@media (display-mode: standalone)": {
+          ":root": {
+            "--app-titlebar-inset-top": "env(safe-area-inset-top, 0px)"
+          }
+        },
+        ".wco": {
+          "--app-titlebar-height": "env(titlebar-area-height, 52px)",
+          "--app-titlebar-inset-top": "env(titlebar-area-y, 0px)",
+          "--app-titlebar-inset-left": "calc(env(titlebar-area-x, 0px) + 0.75rem)",
+          "--app-titlebar-inset-right": "calc(100vw - env(titlebar-area-width, 100vw) - env(titlebar-area-x, 0px) + 0.75rem)",
+          "--app-titlebar-native-controls-inset": "calc(100vw - env(titlebar-area-width, 100vw) - env(titlebar-area-x, 0px) + 0.75rem)"
+        },
+        ".drag-region": {
+          "-webkit-app-region": "drag"
+        },
+        ".drag-region button, .drag-region input, .drag-region textarea, .drag-region select, .drag-region a": {
+          "-webkit-app-region": "no-drag"
+        },
+        "::-webkit-scrollbar": {
+          "width": "var(--app-scrollbar-width)",
+          "height": "var(--app-scrollbar-width)"
+        },
+        "::-webkit-scrollbar-track": {
+          "background": "transparent"
+        },
+        "::-webkit-scrollbar-thumb": {
+          "background-color": "var(--app-scrollbar-thumb)",
+          "border-radius": "9999px"
+        },
+        "::-webkit-scrollbar-thumb:hover": {
+          "background-color": "var(--app-scrollbar-thumb-hover)"
+        },
+        ".dark ::selection": {
+          "background-color": "var(--color-primary)",
+          "color": "var(--color-primary-foreground)"
+        },
+        ".dark input[type=\"date\"]::-webkit-calendar-picker-indicator, .dark input[type=\"time\"]::-webkit-calendar-picker-indicator": {
+          "filter": "invert(1)"
+        },
+        "@media (prefers-reduced-motion: reduce)": {
+          "@keyframes slideUp": {
+            "from": {
+              "opacity": "0"
+            },
+            "to": {
+              "opacity": "1"
+            }
+          },
+          ".animate-pulse-slow": {
+            "animation": "none"
+          },
+          ".card-hover": {
+            "transition-duration": "1ms"
+          },
+          "[data-slot=\"dialog-content\"]": {
+            "--tw-enter-scale": "1",
+            "--tw-exit-scale": "1"
+          }
+        },
+        "@media (prefers-contrast: more)": {
+          ":root:root:root, [data-theme][data-theme][data-theme], .dark.dark.dark": {
+            "--border": "color-mix(in srgb, var(--foreground) 70%, var(--background))",
+            "--input": "color-mix(in srgb, var(--foreground) 70%, var(--background))",
+            "--muted-foreground": "color-mix(in srgb, var(--foreground) 90%, var(--background))"
+          }
+        },
+        "@media (pointer: coarse)": {
+          "[data-slot=\"button\"]": {
+            "min-height": "44px",
+            "min-width": "44px"
+          },
+          "[data-slot=\"input\"], [data-slot=\"command-input\"], [data-slot=\"select-trigger\"]": {
+            "min-height": "44px"
+          },
+          "[data-slot=\"toggle\"]": {
+            "min-height": "44px",
+            "min-width": "44px"
+          },
+          "[data-slot=\"toggle-group-item\"]": {
+            "min-height": "44px",
+            "min-width": "44px"
+          },
+          "[data-slot=\"tabs-list\"]": {
+            "min-height": "50px"
+          },
+          "[data-slot=\"tabs-trigger\"]": {
+            "min-height": "44px",
+            "min-width": "44px"
+          },
+          "[data-slot=\"dialog-close\"]": {
+            "min-height": "44px",
+            "min-width": "44px"
+          },
+          "[data-slot=\"checkbox\"]::after, [data-slot=\"switch\"]::after, a[data-slot=\"badge\"]::after, button[data-slot=\"badge\"]::after": {
+            "content": "\"\"",
+            "position": "absolute",
+            "inset": "auto",
+            "top": "50%",
+            "left": "50%",
+            "width": "100%",
+            "height": "100%",
+            "min-width": "44px",
+            "min-height": "44px",
+            "transform": "translate(-50%, -50%)"
+          },
+          "a[data-slot=\"badge\"], button[data-slot=\"badge\"]": {
+            "position": "relative",
+            "overflow": "visible"
+          }
+        },
+        "@utility pt-safe": {
+          "padding-top": "max(env(safe-area-inset-top), 0px)"
+        },
+        "@utility pb-safe": {
+          "padding-bottom": "max(env(safe-area-inset-bottom), 0px)"
+        },
+        "@utility pl-safe": {
+          "padding-left": "max(env(safe-area-inset-left), 0px)"
+        },
+        "@utility pr-safe": {
+          "padding-right": "max(env(safe-area-inset-right), 0px)"
+        },
+        "@utility px-edge": {
+          "padding-left": "var(--edge-x)",
+          "padding-right": "var(--edge-x-end)"
+        },
+        "@utility pb-edge": {
+          "padding-bottom": "var(--edge-b)"
+        },
+        "@utility inset-corner-br": {
+          "right": "max(var(--corner-clear), var(--safe-r))",
+          "bottom": "var(--edge-b)"
+        },
+        "@utility min-h-app": {
+          "min-height": "100dvh",
+          "@supports not (min-height: 100dvh)": {
+            "min-height": "100vh"
+          }
+        },
+        "html": {
+          "scroll-padding-top": "var(--scroll-pad-top)",
+          "scroll-padding-bottom": "var(--scroll-pad-bottom)"
+        },
+        "@supports (font: -apple-system-body) and (-webkit-touch-callout: none)": {
+          "html": {
+            "font-size": "calc(100% * var(--dt-scale, 1))"
+          }
+        },
+        "@utility surface-glass": {
+          "background": "var(--glass-surface)",
+          "-webkit-backdrop-filter": "blur(var(--glass-blur)) saturate(var(--glass-saturation))",
+          "backdrop-filter": "blur(var(--glass-blur)) saturate(var(--glass-saturation))",
+          "@supports not ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px)))": {
+            "background": "var(--glass-fallback) !important"
+          }
+        },
+        "@utility dialog-glass": {
+          "background": "color-mix(in srgb, var(--color-background) var(--glass-opacity), transparent)",
+          "-webkit-backdrop-filter": "blur(var(--glass-blur)) saturate(var(--glass-saturation))",
+          "backdrop-filter": "blur(var(--glass-blur)) saturate(var(--glass-saturation))",
+          "border-color": "color-mix(in srgb, var(--color-foreground) 10%, transparent)",
+          "@supports not ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px)))": {
+            "background": "var(--color-popover) !important"
+          }
+        },
+        "@utility dropdown-glass": {
+          "background": "color-mix(in srgb, var(--color-popover) var(--glass-opacity), transparent)",
+          "-webkit-backdrop-filter": "blur(var(--glass-blur)) saturate(var(--glass-saturation))",
+          "backdrop-filter": "blur(var(--glass-blur)) saturate(var(--glass-saturation))",
+          "border": "1px solid color-mix(in srgb, var(--color-foreground) 10%, transparent)",
+          "@supports not ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px)))": {
+            "background": "var(--color-popover) !important"
+          }
+        },
+        "@utility surface-grain": {
+          "background-image": "var(--surface-grain)",
+          "background-repeat": "repeat",
+          "background-size": "var(--surface-grain-size)"
+        }
+      },
+      "dependencies": [
+        "@fontsource-variable/ibm-plex-sans"
+      ]
+    },
+    {
+      "name": "theme-ds",
+      "type": "registry:theme",
+      "title": "DS theme",
+      "description": "An opt-in look for the theme item: tinted-neutral scale, hairline edges, a soft sheen on raised surfaces, squircle corners and recessed wells, in light and dark. Choose it with data-theme=\"ds\" (theme-preference lists it in ALL_THEMES); every rule is scoped to that attribute, so a page that never sets it is unchanged.",
+      "registryDependencies": [
+        "deanjstone/frontend/theme"
+      ],
+      "css": {
+        "[data-theme=\"ds\"]": {
+          "--background": "#f3f4f7",
+          "--card": "#fcfcfe",
+          "--popover": "#fefeff",
+          "--muted": "#e8e9ed",
+          "--secondary": "#e4e6ea",
+          "--accent": "#e0e3e8",
+          "--border": "#d4d6da",
+          "--foreground": "#14161b",
+          "--muted-foreground": "#545860",
+          "--secondary-foreground": "#1d1f24",
+          "--primary": "#2858cd",
+          "--primary-foreground": "#f9fafd",
+          "--input": "#7d8086",
+          "--ring": "#3c6ad3",
+          "--destructive": "#b7191c",
+          "--card-foreground": "#14161b",
+          "--popover-foreground": "#14161b",
+          "--accent-foreground": "#14161b",
+          "--destructive-foreground": "#f3f4f7",
+          "--primary-text": "#2858cd",
+          "--chart-2": "#009966",
+          "--chart-3": "#bb4d00",
+          "--chart-4": "#4f39f6",
+          "--chart-5": "#155dfc",
+          "--chart-1": "#2858cd",
+          "--sidebar": "#f3f4f7",
+          "--sidebar-foreground": "#14161b",
+          "--sidebar-primary": "#2858cd",
+          "--sidebar-primary-foreground": "#f9fafd",
+          "--sidebar-accent": "#e0e3e8",
+          "--sidebar-accent-foreground": "#14161b",
+          "--sidebar-border": "#d4d6da",
+          "--sidebar-ring": "#3c6ad3",
+          "--glass-surface": "rgba(252, 252, 254, 0.78)",
+          "--glass-fallback": "#fcfcfe",
+          "--radius": "0.75rem",
+          "color-scheme": "light",
+          "--ds-sheen": "oklch(1 0 0 / 70%)",
+          "--ds-lit-edge": "oklch(1 0 0 / 90%)",
+          "--ds-well": "oklch(0.25 0.03 264 / 10%)"
+        },
+        "[data-theme=\"ds\"] [data-slot=\"card\"],\n[data-theme=\"ds\"] [data-slot=\"popover-content\"],\n[data-theme=\"ds\"] [data-slot=\"dropdown-menu-content\"],\n[data-theme=\"ds\"] [data-slot=\"select-content\"],\n[data-theme=\"ds\"] [data-slot=\"combobox-content\"],\n[data-theme=\"ds\"] [data-slot=\"dialog-content\"],\n[data-theme=\"ds\"] [data-slot=\"alert-dialog-content\"],\n[data-theme=\"ds\"] [data-slot=\"sheet-content\"],\n[data-theme=\"ds\"] [data-slot=\"hover-card-content\"]": {
+          "background-image": "linear-gradient(to bottom, var(--ds-sheen), transparent 55%)",
+          "box-shadow": "inset 0 1px 0 var(--ds-lit-edge), 0 0 0 1px var(--border)",
+          "border-color": "transparent"
+        },
+        "[data-theme=\"ds\"] [data-slot=\"input\"],\n[data-theme=\"ds\"] [data-slot=\"textarea\"],\n[data-theme=\"ds\"] [data-slot=\"select-trigger\"],\n[data-theme=\"ds\"] [data-slot=\"input-group\"],\n[data-theme=\"ds\"] [data-slot=\"tabs-list\"]": {
+          "background-color": "var(--muted)"
+        },
+        "[data-theme=\"ds\"] [data-slot=\"input\"]:not(:focus-visible):not(:focus-within):not([aria-invalid=\"true\"]),\n[data-theme=\"ds\"] [data-slot=\"textarea\"]:not(:focus-visible):not(:focus-within):not([aria-invalid=\"true\"]),\n[data-theme=\"ds\"] [data-slot=\"select-trigger\"]:not(:focus-visible):not(:focus-within):not([aria-invalid=\"true\"]),\n[data-theme=\"ds\"] [data-slot=\"input-group\"]:not(:focus-visible):not(:focus-within):not([aria-invalid=\"true\"]),\n[data-theme=\"ds\"] [data-slot=\"tabs-list\"]:not(:focus-visible):not(:focus-within):not([aria-invalid=\"true\"])": {
+          "box-shadow": "inset 0 1px 2px var(--ds-well)"
+        },
+        "[data-theme=\"ds\"].dark": {
+          "--background": "#0c0d0f",
+          "--card": "#16171a",
+          "--popover": "#1c1e21",
+          "--muted": "#07080a",
+          "--secondary": "#24262a",
+          "--accent": "#282a2f",
+          "--border": "#2c2e32",
+          "--foreground": "#eff0f3",
+          "--muted-foreground": "#a1a5ac",
+          "--secondary-foreground": "#e2e5e9",
+          "--primary": "#6e9bfb",
+          "--primary-foreground": "#0b0d12",
+          "--input": "#6e7279",
+          "--ring": "#6b95ee",
+          "--destructive": "#fd736d",
+          "--card-foreground": "#eff0f3",
+          "--popover-foreground": "#eff0f3",
+          "--accent-foreground": "#eff0f3",
+          "--destructive-foreground": "#0c0d0f",
+          "--primary-text": "#6e9bfb",
+          "--chart-2": "#00d492",
+          "--chart-3": "#ffb900",
+          "--chart-4": "#a3b3ff",
+          "--chart-5": "#51a2ff",
+          "--chart-1": "#6e9bfb",
+          "--sidebar": "#0c0d0f",
+          "--sidebar-foreground": "#eff0f3",
+          "--sidebar-primary": "#6e9bfb",
+          "--sidebar-primary-foreground": "#0b0d12",
+          "--sidebar-accent": "#282a2f",
+          "--sidebar-accent-foreground": "#eff0f3",
+          "--sidebar-border": "#2c2e32",
+          "--sidebar-ring": "#6b95ee",
+          "--glass-surface": "rgba(22, 23, 26, 0.78)",
+          "--glass-fallback": "#16171a",
+          "--radius": "0.75rem",
+          "color-scheme": "dark",
+          "--ds-sheen": "oklch(1 0 0 / 5%)",
+          "--ds-lit-edge": "oklch(1 0 0 / 9%)",
+          "--ds-well": "oklch(0 0 0 / 35%)"
+        },
+        "[data-theme=\"ds\"].dark [data-slot=\"card\"],\n[data-theme=\"ds\"].dark [data-slot=\"popover-content\"],\n[data-theme=\"ds\"].dark [data-slot=\"dropdown-menu-content\"],\n[data-theme=\"ds\"].dark [data-slot=\"select-content\"],\n[data-theme=\"ds\"].dark [data-slot=\"combobox-content\"],\n[data-theme=\"ds\"].dark [data-slot=\"dialog-content\"],\n[data-theme=\"ds\"].dark [data-slot=\"alert-dialog-content\"],\n[data-theme=\"ds\"].dark [data-slot=\"sheet-content\"],\n[data-theme=\"ds\"].dark [data-slot=\"hover-card-content\"]": {
+          "background-image": "linear-gradient(to bottom, var(--ds-sheen), transparent 55%)",
+          "box-shadow": "inset 0 1px 0 var(--ds-lit-edge), 0 0 0 1px var(--border)",
+          "border-color": "transparent"
+        },
+        "[data-theme=\"ds\"].dark [data-slot=\"input\"],\n[data-theme=\"ds\"].dark [data-slot=\"textarea\"],\n[data-theme=\"ds\"].dark [data-slot=\"select-trigger\"],\n[data-theme=\"ds\"].dark [data-slot=\"input-group\"],\n[data-theme=\"ds\"].dark [data-slot=\"tabs-list\"]": {
+          "background-color": "var(--muted)"
+        },
+        "[data-theme=\"ds\"].dark [data-slot=\"input\"]:not(:focus-visible):not(:focus-within):not([aria-invalid=\"true\"]),\n[data-theme=\"ds\"].dark [data-slot=\"textarea\"]:not(:focus-visible):not(:focus-within):not([aria-invalid=\"true\"]),\n[data-theme=\"ds\"].dark [data-slot=\"select-trigger\"]:not(:focus-visible):not(:focus-within):not([aria-invalid=\"true\"]),\n[data-theme=\"ds\"].dark [data-slot=\"input-group\"]:not(:focus-visible):not(:focus-within):not([aria-invalid=\"true\"]),\n[data-theme=\"ds\"].dark [data-slot=\"tabs-list\"]:not(:focus-visible):not(:focus-within):not([aria-invalid=\"true\"])": {
+          "box-shadow": "inset 0 1px 2px var(--ds-well)"
+        },
+        "@supports (corner-shape: squircle)": {
+          "[data-theme=\"ds\"] [data-slot=\"card\"],\n[data-theme=\"ds\"] [data-slot=\"popover-content\"],\n[data-theme=\"ds\"] [data-slot=\"dropdown-menu-content\"],\n[data-theme=\"ds\"] [data-slot=\"select-content\"],\n[data-theme=\"ds\"] [data-slot=\"combobox-content\"],\n[data-theme=\"ds\"] [data-slot=\"dialog-content\"],\n[data-theme=\"ds\"] [data-slot=\"alert-dialog-content\"],\n[data-theme=\"ds\"] [data-slot=\"sheet-content\"],\n[data-theme=\"ds\"] [data-slot=\"hover-card-content\"],\n[data-theme=\"ds\"] [data-slot=\"input\"],\n[data-theme=\"ds\"] [data-slot=\"textarea\"],\n[data-theme=\"ds\"] [data-slot=\"select-trigger\"],\n[data-theme=\"ds\"] [data-slot=\"input-group\"],\n[data-theme=\"ds\"] [data-slot=\"tabs-list\"],\n[data-theme=\"ds\"] [data-slot=\"button\"],\n[data-theme=\"ds\"] [data-slot=\"card-list-entry\"],\n[data-theme=\"ds\"] [data-slot=\"card-list-group\"]": {
+            "corner-shape": "squircle"
+          }
+        }
+      }
+    },
+    {
+      "name": "theme-reading",
+      "type": "registry:theme",
+      "title": "Reading theme",
+      "description": "The reader's four reading themes (Light, Sepia, Dark, Night) for a whole app, chosen with data-reading-theme=\"light|sepia|dark|night\" on <html>. Every rule is scoped to that attribute, so a page that never sets it is unchanged; because it lives on the root, portalled sheets and dialogs follow too. Ships the full token set, WCAG AA, plus --reading-* highlight and --tw-prose-* typography variables.",
+      "registryDependencies": [
+        "deanjstone/frontend/theme"
+      ],
+      "css": {
+        "[data-reading-theme=\"light\"][data-reading-theme=\"light\"][data-reading-theme=\"light\"]": {
+          "color-scheme": "light",
+          "--background": "#ffffff",
+          "--foreground": "#1a1815",
+          "--card": "#ffffff",
+          "--card-foreground": "#1a1815",
+          "--popover": "#ffffff",
+          "--popover-foreground": "#1a1815",
+          "--primary": "#0a6f75",
+          "--primary-foreground": "#ffffff",
+          "--primary-text": "#0a6f75",
+          "--secondary": "#f4f1ed",
+          "--secondary-foreground": "#1a1815",
+          "--muted": "#f4f1ed",
+          "--muted-foreground": "#6b6660",
+          "--accent": "#ece6dc",
+          "--accent-foreground": "#1a1815",
+          "--destructive": "#c10007",
+          "--destructive-foreground": "#ffffff",
+          "--border": "#e7e2da",
+          "--input": "#8a8176",
+          "--ring": "#0a6f75",
+          "--chart-1": "#0a6f75",
+          "--chart-2": "#009966",
+          "--chart-3": "#bb4d00",
+          "--chart-4": "#4f39f6",
+          "--chart-5": "#155dfc",
+          "--sidebar": "#ffffff",
+          "--sidebar-foreground": "#1a1815",
+          "--sidebar-primary": "#0a6f75",
+          "--sidebar-primary-foreground": "#ffffff",
+          "--sidebar-accent": "#ece6dc",
+          "--sidebar-accent-foreground": "#1a1815",
+          "--sidebar-border": "#e7e2da",
+          "--sidebar-ring": "#0a6f75",
+          "--glass-surface": "rgba(255, 255, 255, 0.78)",
+          "--glass-fallback": "#f4f1ed",
+          "--success": "#137333",
+          "--success-foreground": "#ffffff",
+          "--warning": "#8a5300",
+          "--warning-foreground": "#ffffff",
+          "--unreachable": "#b04400",
+          "--unreachable-foreground": "#ffffff",
+          "--critical": "#c10007",
+          "--critical-foreground": "#ffffff",
+          "--reading-bg": "#ffffff",
+          "--reading-fg": "#1a1815",
+          "--reading-border": "#e7e2da",
+          "--reading-highlight-bg": "#fef08a",
+          "--reading-highlight-fg": "#1a1815",
+          "--reading-highlight-border": "#ca8a04",
+          "--tw-prose-body": "#1a1815",
+          "--tw-prose-headings": "#1a1815",
+          "--tw-prose-lead": "#6b6660",
+          "--tw-prose-links": "#0a6f75",
+          "--tw-prose-bold": "#1a1815",
+          "--tw-prose-counters": "#6b6660",
+          "--tw-prose-bullets": "#6b6660",
+          "--tw-prose-hr": "#e7e2da",
+          "--tw-prose-quotes": "#1a1815",
+          "--tw-prose-quote-borders": "#e7e2da",
+          "--tw-prose-captions": "#6b6660",
+          "--tw-prose-kbd": "#1a1815",
+          "--tw-prose-code": "#1a1815",
+          "--tw-prose-pre-code": "#1a1815",
+          "--tw-prose-pre-bg": "#f4f1ed",
+          "--tw-prose-th-borders": "#e7e2da",
+          "--tw-prose-td-borders": "#e7e2da"
+        },
+        "[data-reading-theme=\"sepia\"][data-reading-theme=\"sepia\"][data-reading-theme=\"sepia\"]": {
+          "color-scheme": "light",
+          "--background": "#f6efdd",
+          "--foreground": "#433422",
+          "--card": "#fbf6e8",
+          "--card-foreground": "#433422",
+          "--popover": "#fbf6e8",
+          "--popover-foreground": "#433422",
+          "--primary": "#9a3412",
+          "--primary-foreground": "#fffaf0",
+          "--primary-text": "#9a3412",
+          "--secondary": "#efe4c8",
+          "--secondary-foreground": "#433422",
+          "--muted": "#efe4c8",
+          "--muted-foreground": "#6a5a44",
+          "--accent": "#e7d8b5",
+          "--accent-foreground": "#433422",
+          "--destructive": "#b91c1c",
+          "--destructive-foreground": "#fffaf0",
+          "--border": "#ddcfae",
+          "--input": "#8a7a60",
+          "--ring": "#9a3412",
+          "--chart-1": "#9a3412",
+          "--chart-2": "#009966",
+          "--chart-3": "#bb4d00",
+          "--chart-4": "#4f39f6",
+          "--chart-5": "#155dfc",
+          "--sidebar": "#fbf6e8",
+          "--sidebar-foreground": "#433422",
+          "--sidebar-primary": "#9a3412",
+          "--sidebar-primary-foreground": "#fffaf0",
+          "--sidebar-accent": "#e7d8b5",
+          "--sidebar-accent-foreground": "#433422",
+          "--sidebar-border": "#ddcfae",
+          "--sidebar-ring": "#9a3412",
+          "--glass-surface": "rgba(251, 246, 232, 0.78)",
+          "--glass-fallback": "#efe4c8",
+          "--success": "#137333",
+          "--success-foreground": "#fffaf0",
+          "--warning": "#8a5300",
+          "--warning-foreground": "#fffaf0",
+          "--unreachable": "#a03d00",
+          "--unreachable-foreground": "#fffaf0",
+          "--critical": "#b91c1c",
+          "--critical-foreground": "#fffaf0",
+          "--reading-bg": "#f6efdd",
+          "--reading-fg": "#433422",
+          "--reading-border": "#ddcfae",
+          "--reading-highlight-bg": "#f6d57a",
+          "--reading-highlight-fg": "#2c2115",
+          "--reading-highlight-border": "#b45309",
+          "--tw-prose-body": "#433422",
+          "--tw-prose-headings": "#433422",
+          "--tw-prose-lead": "#7a6a52",
+          "--tw-prose-links": "#9a3412",
+          "--tw-prose-bold": "#433422",
+          "--tw-prose-counters": "#7a6a52",
+          "--tw-prose-bullets": "#7a6a52",
+          "--tw-prose-hr": "#ddcfae",
+          "--tw-prose-quotes": "#433422",
+          "--tw-prose-quote-borders": "#ddcfae",
+          "--tw-prose-captions": "#7a6a52",
+          "--tw-prose-kbd": "#433422",
+          "--tw-prose-code": "#433422",
+          "--tw-prose-pre-code": "#433422",
+          "--tw-prose-pre-bg": "#efe4c8",
+          "--tw-prose-th-borders": "#ddcfae",
+          "--tw-prose-td-borders": "#ddcfae"
+        },
+        "[data-reading-theme=\"dark\"][data-reading-theme=\"dark\"][data-reading-theme=\"dark\"]": {
+          "color-scheme": "dark",
+          "--background": "#24211e",
+          "--foreground": "#ece7df",
+          "--card": "#2a2622",
+          "--card-foreground": "#ece7df",
+          "--popover": "#2a2622",
+          "--popover-foreground": "#ece7df",
+          "--primary": "#8fd0d6",
+          "--primary-foreground": "#1a1815",
+          "--primary-text": "#8fd0d6",
+          "--secondary": "#322d28",
+          "--secondary-foreground": "#ece7df",
+          "--muted": "#171412",
+          "--muted-foreground": "#a89f92",
+          "--accent": "#3a342e",
+          "--accent-foreground": "#ece7df",
+          "--destructive": "#ff7073",
+          "--destructive-foreground": "#1a1815",
+          "--border": "#453f37",
+          "--input": "#786e62",
+          "--ring": "#8fd0d6",
+          "--chart-1": "#8fd0d6",
+          "--chart-2": "#00d492",
+          "--chart-3": "#fbbf24",
+          "--chart-4": "#a5b4fc",
+          "--chart-5": "#60a5fa",
+          "--sidebar": "#2a2622",
+          "--sidebar-foreground": "#ece7df",
+          "--sidebar-primary": "#8fd0d6",
+          "--sidebar-primary-foreground": "#1a1815",
+          "--sidebar-accent": "#3a342e",
+          "--sidebar-accent-foreground": "#ece7df",
+          "--sidebar-border": "#453f37",
+          "--sidebar-ring": "#8fd0d6",
+          "--glass-surface": "rgba(42, 38, 34, 0.74)",
+          "--glass-fallback": "#171412",
+          "--success": "#4ade80",
+          "--success-foreground": "#1a1815",
+          "--warning": "#fbbf24",
+          "--warning-foreground": "#1a1815",
+          "--unreachable": "#fb923c",
+          "--unreachable-foreground": "#1a1815",
+          "--critical": "#ff7a7e",
+          "--critical-foreground": "#1a1815",
+          "--reading-bg": "#24211e",
+          "--reading-fg": "#ece7df",
+          "--reading-border": "#453f37",
+          "--reading-highlight-bg": "rgba(234, 179, 8, 0.3)",
+          "--reading-highlight-fg": "#f8f4ed",
+          "--reading-highlight-border": "#eab308",
+          "--tw-prose-body": "#ece7df",
+          "--tw-prose-headings": "#ece7df",
+          "--tw-prose-lead": "#a89f92",
+          "--tw-prose-links": "#8fd0d6",
+          "--tw-prose-bold": "#ece7df",
+          "--tw-prose-counters": "#a89f92",
+          "--tw-prose-bullets": "#a89f92",
+          "--tw-prose-hr": "#453f37",
+          "--tw-prose-quotes": "#ece7df",
+          "--tw-prose-quote-borders": "#453f37",
+          "--tw-prose-captions": "#a89f92",
+          "--tw-prose-kbd": "#ece7df",
+          "--tw-prose-code": "#ece7df",
+          "--tw-prose-pre-code": "#ece7df",
+          "--tw-prose-pre-bg": "#171412",
+          "--tw-prose-th-borders": "#453f37",
+          "--tw-prose-td-borders": "#453f37"
+        },
+        "[data-reading-theme=\"night\"][data-reading-theme=\"night\"][data-reading-theme=\"night\"]": {
+          "color-scheme": "dark",
+          "--background": "#000000",
+          "--foreground": "#cfcfcf",
+          "--card": "#0c0c0c",
+          "--card-foreground": "#cfcfcf",
+          "--popover": "#111111",
+          "--popover-foreground": "#cfcfcf",
+          "--primary": "#9db8c4",
+          "--primary-foreground": "#000000",
+          "--primary-text": "#9db8c4",
+          "--secondary": "#1a1a1a",
+          "--secondary-foreground": "#cfcfcf",
+          "--muted": "#111111",
+          "--muted-foreground": "#8a8a8a",
+          "--accent": "#222222",
+          "--accent-foreground": "#cfcfcf",
+          "--destructive": "#ff6467",
+          "--destructive-foreground": "#000000",
+          "--border": "#262626",
+          "--input": "#6b6b6b",
+          "--ring": "#9db8c4",
+          "--chart-1": "#9db8c4",
+          "--chart-2": "#00d492",
+          "--chart-3": "#fbbf24",
+          "--chart-4": "#a5b4fc",
+          "--chart-5": "#60a5fa",
+          "--sidebar": "#0c0c0c",
+          "--sidebar-foreground": "#cfcfcf",
+          "--sidebar-primary": "#9db8c4",
+          "--sidebar-primary-foreground": "#000000",
+          "--sidebar-accent": "#222222",
+          "--sidebar-accent-foreground": "#cfcfcf",
+          "--sidebar-border": "#262626",
+          "--sidebar-ring": "#9db8c4",
+          "--glass-surface": "rgba(12, 12, 12, 0.74)",
+          "--glass-fallback": "#111111",
+          "--success": "#4ade80",
+          "--success-foreground": "#000000",
+          "--warning": "#fbbf24",
+          "--warning-foreground": "#000000",
+          "--unreachable": "#fb923c",
+          "--unreachable-foreground": "#000000",
+          "--critical": "#ff7a7e",
+          "--critical-foreground": "#000000",
+          "--reading-bg": "#000000",
+          "--reading-fg": "#cfcfcf",
+          "--reading-border": "#262626",
+          "--reading-highlight-bg": "rgba(234, 179, 8, 0.28)",
+          "--reading-highlight-fg": "#f0ece1",
+          "--reading-highlight-border": "#ca8a04",
+          "--tw-prose-body": "#cfcfcf",
+          "--tw-prose-headings": "#cfcfcf",
+          "--tw-prose-lead": "#8a8a8a",
+          "--tw-prose-links": "#9db8c4",
+          "--tw-prose-bold": "#cfcfcf",
+          "--tw-prose-counters": "#8a8a8a",
+          "--tw-prose-bullets": "#8a8a8a",
+          "--tw-prose-hr": "#262626",
+          "--tw-prose-quotes": "#cfcfcf",
+          "--tw-prose-quote-borders": "#262626",
+          "--tw-prose-captions": "#8a8a8a",
+          "--tw-prose-kbd": "#cfcfcf",
+          "--tw-prose-code": "#cfcfcf",
+          "--tw-prose-pre-code": "#cfcfcf",
+          "--tw-prose-pre-bg": "#111111",
+          "--tw-prose-th-borders": "#262626",
+          "--tw-prose-td-borders": "#262626"
+        }
+      }
+    },
+    {
+      "name": "theme-preference",
+      "type": "registry:lib",
+      "files": [
+        {
+          "path": "registry/lib/theme-preference.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "nav-link",
+      "type": "registry:lib",
+      "files": [
+        {
+          "path": "registry/lib/nav-link.tsx",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "use-theme-preference",
+      "type": "registry:hook",
+      "registryDependencies": [
+        "deanjstone/frontend/theme-preference"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/hooks/use-theme-preference.ts",
+          "type": "registry:hook"
+        }
+      ]
+    },
+    {
+      "name": "font-preference",
+      "type": "registry:lib",
+      "registryDependencies": [
+        "deanjstone/frontend/theme-preference"
+      ],
+      "files": [
+        {
+          "path": "registry/lib/font-preference.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "reading-theme-preference",
+      "type": "registry:lib",
+      "registryDependencies": [
+        "deanjstone/frontend/theme-preference"
+      ],
+      "files": [
+        {
+          "path": "registry/lib/reading-theme-preference.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "use-font-preference",
+      "type": "registry:hook",
+      "registryDependencies": [
+        "deanjstone/frontend/font-preference"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/hooks/use-font-preference.ts",
+          "type": "registry:hook"
+        }
+      ]
+    },
+    {
+      "name": "use-reading-theme-preference",
+      "type": "registry:hook",
+      "registryDependencies": [
+        "deanjstone/frontend/reading-theme-preference"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/hooks/use-reading-theme-preference.ts",
+          "type": "registry:hook"
+        }
+      ]
+    },
+    {
+      "name": "font-aspekta",
+      "type": "registry:file",
+      "title": "Aspekta and Azeret Mono font option",
+      "description": "An opt-in font option: Aspekta (UI) and Azeret Mono (code), applied where <html data-font=\"aspekta\"> is set and absent otherwise. Ships the stylesheet, an install script that downloads the original SIL OFL font files from their own repositories and checks their sha256, and the licence notices. The font binaries are not in the item (shadcn reads files as text).",
+      "registryDependencies": [
+        "deanjstone/frontend/font-preference"
+      ],
+      "files": [
+        {
+          "path": "registry/fonts/ds-fonts.css",
+          "type": "registry:file",
+          "target": "~/src/ds-fonts.css"
+        },
+        {
+          "path": "registry/fonts/install-ds-fonts.sh",
+          "type": "registry:file",
+          "target": "~/scripts/install-ds-fonts.sh"
+        },
+        {
+          "path": "registry/fonts/aspekta/LICENSE.txt",
+          "type": "registry:file",
+          "target": "~/public/fonts/ds/LICENSE-Aspekta.txt"
+        },
+        {
+          "path": "registry/fonts/azeret-mono/OFL.txt",
+          "type": "registry:file",
+          "target": "~/public/fonts/ds/OFL-Azeret-Mono.txt"
+        },
+        {
+          "path": "registry/fonts/azeret-mono/AUTHORS.txt",
+          "type": "registry:file",
+          "target": "~/public/fonts/ds/AUTHORS-Azeret-Mono.txt"
+        }
+      ]
+    },
+    {
+      "name": "page-header",
+      "type": "registry:block",
+      "dependencies": [
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/blocks/page-header.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "card-list",
+      "type": "registry:block",
+      "registryDependencies": [
+        "deanjstone/frontend/swipe-actions"
+      ],
+      "dependencies": [
+        "@base-ui/react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/blocks/card-list.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "swipe-actions",
+      "type": "registry:block",
+      "dependencies": [
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/blocks/swipe-actions.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "diff-core",
+      "type": "registry:lib",
+      "files": [
+        {
+          "path": "registry/lib/diff-core.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "file-diff",
+      "type": "registry:block",
+      "registryDependencies": [
+        "deanjstone/frontend/button",
+        "deanjstone/frontend/collapsible",
+        "deanjstone/frontend/diff-core"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/blocks/file-diff.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "issue-row",
+      "type": "registry:block",
+      "registryDependencies": [
+        "deanjstone/frontend/context-menu",
+        "deanjstone/frontend/dropdown-menu"
+      ],
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/blocks/issue-row.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "filter-core",
+      "type": "registry:lib",
+      "files": [
+        {
+          "path": "registry/lib/filter-core.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "url-state",
+      "type": "registry:lib",
+      "files": [
+        {
+          "path": "registry/lib/url-state.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "relative-time",
+      "type": "registry:lib",
+      "files": [
+        {
+          "path": "registry/lib/relative-time.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "use-filter-state",
+      "type": "registry:hook",
+      "registryDependencies": [
+        "deanjstone/frontend/filter-core",
+        "deanjstone/frontend/url-state"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/hooks/use-filter-state.ts",
+          "type": "registry:hook"
+        }
+      ]
+    },
+    {
+      "name": "filter-builder",
+      "type": "registry:block",
+      "registryDependencies": [
+        "deanjstone/frontend/badge",
+        "deanjstone/frontend/button",
+        "deanjstone/frontend/checkbox",
+        "deanjstone/frontend/input",
+        "deanjstone/frontend/native-select",
+        "deanjstone/frontend/popover",
+        "deanjstone/frontend/sheet",
+        "deanjstone/frontend/use-mobile",
+        "deanjstone/frontend/filter-core"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/blocks/filter-builder.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "filter-row",
+      "type": "registry:block",
+      "registryDependencies": [
+        "deanjstone/frontend/button",
+        "deanjstone/frontend/input"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/blocks/filter-row.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "app-tile-grid",
+      "type": "registry:block",
+      "registryDependencies": [
+        "deanjstone/frontend/nav-link"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/blocks/app-tile-grid.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "list-group-core",
+      "type": "registry:lib",
+      "files": [
+        {
+          "path": "registry/lib/list-group-core.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "use-display-settings",
+      "type": "registry:hook",
+      "registryDependencies": [
+        "deanjstone/frontend/list-group-core"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/hooks/use-display-settings.ts",
+          "type": "registry:hook"
+        }
+      ]
+    },
+    {
+      "name": "grouped-list",
+      "type": "registry:block",
+      "registryDependencies": [
+        "deanjstone/frontend/button",
+        "deanjstone/frontend/checkbox",
+        "deanjstone/frontend/collapsible",
+        "deanjstone/frontend/native-select",
+        "deanjstone/frontend/popover",
+        "deanjstone/frontend/list-group-core"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/blocks/grouped-list.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "empty-page",
+      "type": "registry:block",
+      "registryDependencies": [
+        "deanjstone/frontend/empty"
+      ],
+      "dependencies": [
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/blocks/empty-page.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "app-switcher",
+      "type": "registry:block",
+      "registryDependencies": [
+        "deanjstone/frontend/button",
+        "deanjstone/frontend/popover",
+        "deanjstone/frontend/sheet",
+        "deanjstone/frontend/toggle-group",
+        "deanjstone/frontend/nav-link",
+        "deanjstone/frontend/theme-preference"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/blocks/app-switcher.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "focus-back",
+      "type": "registry:block",
+      "registryDependencies": [
+        "deanjstone/frontend/nav-link"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/blocks/focus-back.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "app-shell",
+      "type": "registry:block",
+      "registryDependencies": [
+        "deanjstone/frontend/app-switcher",
+        "deanjstone/frontend/button",
+        "deanjstone/frontend/sheet",
+        "deanjstone/frontend/nav-link",
+        "deanjstone/frontend/focus-back"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/blocks/app-shell.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "settings-page",
+      "type": "registry:block",
+      "registryDependencies": [
+        "deanjstone/frontend/page-header",
+        "deanjstone/frontend/toggle-group",
+        "deanjstone/frontend/theme-preference",
+        "deanjstone/frontend/font-preference"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/blocks/settings-page.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "login",
+      "type": "registry:block",
+      "registryDependencies": [
+        "deanjstone/frontend/button",
+        "deanjstone/frontend/card",
+        "deanjstone/frontend/field",
+        "deanjstone/frontend/input",
+        "deanjstone/frontend/spinner"
+      ],
+      "dependencies": [
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/blocks/login.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "utils",
+      "type": "registry:lib",
+      "dependencies": [
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/lib/utils.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "button",
+      "type": "registry:ui",
+      "dependencies": [
+        "class-variance-authority",
+        "@base-ui/react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "card",
+      "type": "registry:ui",
+      "dependencies": [
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "reading-card",
+      "type": "registry:ui",
+      "dependencies": [
+        "cn@^0.5.0"
+      ],
+      "registryDependencies": [
+        "deanjstone/frontend/theme"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/reading-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "label",
+      "type": "registry:ui",
+      "dependencies": [
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/label.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "input",
+      "type": "registry:ui",
+      "files": [
+        {
+          "path": "registry/base-nova/ui/input.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "dependencies": [
+        "@base-ui/react",
+        "cn@^0.5.0"
+      ]
+    },
+    {
+      "name": "dialog",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "deanjstone/frontend/button"
+      ],
+      "dependencies": [
+        "@ui-sdk/core@0.1.0-beta.17",
+        "@ui-sdk/react@0.1.0-beta.17",
+        "lucide-react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/dialog.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "tabs",
+      "type": "registry:ui",
+      "dependencies": [
+        "class-variance-authority",
+        "@ui-sdk/core@0.1.0-beta.17",
+        "@ui-sdk/react@0.1.0-beta.17",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/tabs.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "table",
+      "type": "registry:ui",
+      "dependencies": [
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/table.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "badge",
+      "type": "registry:ui",
+      "dependencies": [
+        "class-variance-authority",
+        "@base-ui/react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/badge.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "alert-dialog",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "deanjstone/frontend/button"
+      ],
+      "dependencies": [
+        "@ui-sdk/core@0.1.0-beta.17",
+        "@ui-sdk/react@0.1.0-beta.17",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/alert-dialog.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "avatar",
+      "type": "registry:ui",
+      "dependencies": [
+        "@base-ui/react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/avatar.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "checkbox",
+      "type": "registry:ui",
+      "dependencies": [
+        "@ui-sdk/core@0.1.0-beta.17",
+        "@ui-sdk/react@0.1.0-beta.17",
+        "lucide-react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/checkbox.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "collapsible",
+      "type": "registry:ui",
+      "dependencies": [
+        "@ui-sdk/core@0.1.0-beta.17",
+        "@ui-sdk/react@0.1.0-beta.17"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/collapsible.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "drawer",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "deanjstone/frontend/button"
+      ],
+      "dependencies": [
+        "@ui-sdk/core@0.1.0-beta.17",
+        "@ui-sdk/react@0.1.0-beta.17",
+        "lucide-react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/drawer.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "dropdown-menu",
+      "type": "registry:ui",
+      "dependencies": [
+        "@ui-sdk/core@0.1.0-beta.17",
+        "@ui-sdk/react@0.1.0-beta.17",
+        "cn@^0.5.0",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/dropdown-menu.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "popover",
+      "type": "registry:ui",
+      "dependencies": [
+        "@ui-sdk/core@0.1.0-beta.17",
+        "@ui-sdk/react@0.1.0-beta.17",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/popover.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "progress",
+      "type": "registry:ui",
+      "dependencies": [
+        "@base-ui/react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/progress.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "scroll-area",
+      "type": "registry:ui",
+      "dependencies": [
+        "@base-ui/react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/scroll-area.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "select",
+      "type": "registry:ui",
+      "dependencies": [
+        "@ui-sdk/core@0.1.0-beta.17",
+        "@ui-sdk/react@0.1.0-beta.17",
+        "cn@^0.5.0",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/select.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "separator",
+      "type": "registry:ui",
+      "dependencies": [
+        "@base-ui/react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/separator.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sheet",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "deanjstone/frontend/button"
+      ],
+      "dependencies": [
+        "@ui-sdk/core@0.1.0-beta.17",
+        "@ui-sdk/react@0.1.0-beta.17",
+        "lucide-react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/sheet.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "skeleton",
+      "type": "registry:ui",
+      "dependencies": [
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/skeleton.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "slider",
+      "type": "registry:ui",
+      "dependencies": [
+        "@ui-sdk/core@0.1.0-beta.17",
+        "@ui-sdk/react@0.1.0-beta.17",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/slider.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sonner",
+      "type": "registry:ui",
+      "dependencies": [
+        "next-themes",
+        "sonner",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/sonner.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "switch",
+      "type": "registry:ui",
+      "dependencies": [
+        "@ui-sdk/core@0.1.0-beta.17",
+        "@ui-sdk/react@0.1.0-beta.17",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/switch.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "textarea",
+      "type": "registry:ui",
+      "dependencies": [
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/textarea.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "message",
+      "type": "registry:ui",
+      "dependencies": [
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/message.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "bubble",
+      "type": "registry:ui",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/bubble.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "marker",
+      "type": "registry:ui",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/marker.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "attachment",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "deanjstone/frontend/button"
+      ],
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/attachment.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "message-scroller",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "deanjstone/frontend/button"
+      ],
+      "dependencies": [
+        "@shadcn/react@^0.3.1",
+        "lucide-react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/message-scroller.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "tooltip",
+      "type": "registry:ui",
+      "dependencies": [
+        "@ui-sdk/core@0.1.0-beta.17",
+        "@ui-sdk/react@0.1.0-beta.17",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/tooltip.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "use-mobile",
+      "type": "registry:hook",
+      "files": [
+        {
+          "path": "registry/base-nova/hooks/use-mobile.ts",
+          "type": "registry:hook"
+        }
+      ]
+    },
+    {
+      "name": "use-online",
+      "type": "registry:hook",
+      "files": [
+        {
+          "path": "registry/base-nova/hooks/use-online.ts",
+          "type": "registry:hook"
+        }
+      ]
+    },
+    {
+      "name": "item",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "deanjstone/frontend/separator"
+      ],
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/item.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "empty",
+      "type": "registry:ui",
+      "dependencies": [
+        "class-variance-authority",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/empty.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sidebar",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "deanjstone/frontend/use-mobile",
+        "deanjstone/frontend/button",
+        "deanjstone/frontend/input",
+        "deanjstone/frontend/separator",
+        "deanjstone/frontend/sheet",
+        "deanjstone/frontend/skeleton",
+        "deanjstone/frontend/tooltip"
+      ],
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority",
+        "lucide-react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/sidebar.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "spinner",
+      "type": "registry:ui",
+      "dependencies": [
+        "lucide-react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/spinner.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "field",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "deanjstone/frontend/label",
+        "deanjstone/frontend/separator"
+      ],
+      "dependencies": [
+        "class-variance-authority",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/field.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "input-group",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "deanjstone/frontend/button",
+        "deanjstone/frontend/input",
+        "deanjstone/frontend/textarea"
+      ],
+      "dependencies": [
+        "class-variance-authority",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/input-group.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "toggle",
+      "type": "registry:ui",
+      "dependencies": [
+        "@ui-sdk/core@0.1.0-beta.17",
+        "@ui-sdk/react@0.1.0-beta.17",
+        "class-variance-authority",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/toggle.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "toggle-group",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "deanjstone/frontend/toggle"
+      ],
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/toggle-group.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "button-group",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "deanjstone/frontend/separator"
+      ],
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/button-group.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "calendar",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "deanjstone/frontend/button"
+      ],
+      "dependencies": [
+        "react-day-picker@^9.14.0",
+        "date-fns@^4.4.0",
+        "lucide-react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/calendar.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "date-picker",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "deanjstone/frontend/button",
+        "deanjstone/frontend/calendar",
+        "deanjstone/frontend/popover"
+      ],
+      "dependencies": [
+        "date-fns@^4.4.0",
+        "lucide-react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/date-picker.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "radio-group",
+      "type": "registry:ui",
+      "dependencies": [
+        "@ui-sdk/core@0.1.0-beta.17",
+        "@ui-sdk/react@0.1.0-beta.17",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/radio-group.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "native-select",
+      "type": "registry:ui",
+      "dependencies": [
+        "cn@^0.5.0",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/native-select.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "input-otp",
+      "type": "registry:ui",
+      "dependencies": [
+        "cn@^0.5.0",
+        "input-otp@^1.5.0",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/input-otp.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "combobox",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "deanjstone/frontend/button",
+        "deanjstone/frontend/input-group"
+      ],
+      "dependencies": [
+        "@ui-sdk/core@0.1.0-beta.17",
+        "@ui-sdk/react@0.1.0-beta.17",
+        "cn@^0.5.0",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/combobox.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "context-menu",
+      "type": "registry:ui",
+      "dependencies": [
+        "@ui-sdk/core@0.1.0-beta.17",
+        "@ui-sdk/react@0.1.0-beta.17",
+        "cn@^0.5.0",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/context-menu.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "hover-card",
+      "type": "registry:ui",
+      "dependencies": [
+        "@ui-sdk/core@0.1.0-beta.17",
+        "@ui-sdk/react@0.1.0-beta.17",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/hover-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "menubar",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "deanjstone/frontend/dropdown-menu"
+      ],
+      "dependencies": [
+        "@ui-sdk/core@0.1.0-beta.17",
+        "@ui-sdk/react@0.1.0-beta.17",
+        "cn@^0.5.0",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/menubar.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "navigation-menu",
+      "type": "registry:ui",
+      "dependencies": [
+        "@ui-sdk/core@0.1.0-beta.17",
+        "@ui-sdk/react@0.1.0-beta.17",
+        "class-variance-authority",
+        "cn@^0.5.0",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/navigation-menu.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "accordion",
+      "type": "registry:ui",
+      "dependencies": [
+        "@ui-sdk/core@0.1.0-beta.17",
+        "@ui-sdk/react@0.1.0-beta.17",
+        "cn@^0.5.0",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/accordion.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "alert",
+      "type": "registry:ui",
+      "dependencies": [
+        "class-variance-authority",
+        "lucide-react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/alert.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "aspect-ratio",
+      "type": "registry:ui",
+      "dependencies": [
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/aspect-ratio.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "kbd",
+      "type": "registry:ui",
+      "dependencies": [
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/kbd.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "stat-tile",
+      "type": "registry:ui",
+      "dependencies": [
+        "cn@^0.5.0",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/stat-tile.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "notice",
+      "type": "registry:ui",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "deanjstone/frontend/alert"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/notice.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "offline-banner",
+      "type": "registry:ui",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "deanjstone/frontend/alert",
+        "deanjstone/frontend/use-online"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/offline-banner.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "copy-button",
+      "type": "registry:ui",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "deanjstone/frontend/button"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/copy-button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "markdown",
+      "type": "registry:ui",
+      "dependencies": [
+        "react-markdown@^10.1.0",
+        "remark-gfm@^4.0.1",
+        "remend@^1.5.1",
+        "cn@^0.5.0"
+      ],
+      "registryDependencies": [
+        "deanjstone/frontend/link-pill-core"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/markdown.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "resizable",
+      "type": "registry:ui",
+      "dependencies": [
+        "cn@^0.5.0",
+        "react-resizable-panels@^4.16.1"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/resizable.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "carousel",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "deanjstone/frontend/button"
+      ],
+      "dependencies": [
+        "cn@^0.5.0",
+        "embla-carousel-react@^8.6.0",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/carousel.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "pagination",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "deanjstone/frontend/button"
+      ],
+      "dependencies": [
+        "cn@^0.5.0",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/pagination.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "chart",
+      "type": "registry:ui",
+      "title": "chart",
+      "description": "The recharts wrapper (ChartContainer, tooltip and legend content) restyled to theme tokens: colour a series with var(--chart-1) to var(--chart-5). chart-lazy.tsx adds createLazyChart, which loads the recharts module on first render behind a 16:9 skeleton, so recharts stays out of the first bundle.",
+      "registryDependencies": [
+        "deanjstone/frontend/skeleton"
+      ],
+      "dependencies": [
+        "cn@^0.5.0",
+        "recharts@^3.8.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/chart.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/base-nova/ui/chart-lazy.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "data-table",
+      "type": "registry:ui",
+      "title": "data-table",
+      "description": "The table item driven by @tanstack/react-table v8: sortable column headers (aria-sort), one column filter and a pager that announces the page.",
+      "registryDependencies": [
+        "deanjstone/frontend/table",
+        "deanjstone/frontend/button",
+        "deanjstone/frontend/input"
+      ],
+      "dependencies": [
+        "cn@^0.5.0",
+        "@tanstack/react-table@^8.21.3",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/data-table.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "page-transition-core",
+      "type": "registry:lib",
+      "files": [
+        {
+          "path": "registry/lib/page-transition-core.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "page-transition",
+      "type": "registry:ui",
+      "title": "page-transition",
+      "description": "A WebGL sweep between views in the theme's colours, light and dark (glimm). Opt in with PageTransitionProvider and usePageTransition; reduced motion, no WebGL and a lost context are a plain cut.",
+      "registryDependencies": [
+        "deanjstone/frontend/page-transition-core"
+      ],
+      "dependencies": [
+        "glimm@0.4.1"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/page-transition.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "link-pill-core",
+      "type": "registry:lib",
+      "files": [
+        {
+          "path": "registry/lib/link-pill-core.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "link-pill-css",
+      "type": "registry:file",
+      "files": [
+        {
+          "path": "registry/lib/link-pill.css",
+          "type": "registry:file",
+          "target": "~/link-pill.css"
+        }
+      ]
+    },
+    {
+      "name": "link-pill-html",
+      "type": "registry:lib",
+      "registryDependencies": [
+        "deanjstone/frontend/link-pill-core",
+        "deanjstone/frontend/link-pill-css"
+      ],
+      "files": [
+        {
+          "path": "registry/lib/link-pill-html.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "link-pill",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "deanjstone/frontend/link-pill-core",
+        "deanjstone/frontend/link-pill-css"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/link-pill.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "breadcrumb",
+      "type": "registry:ui",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/breadcrumb.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "command",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "deanjstone/frontend/dialog",
+        "deanjstone/frontend/input-group"
+      ],
+      "dependencies": [
+        "cmdk",
+        "lucide-react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/command.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "trace",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "deanjstone/frontend/collapsible",
+        "deanjstone/frontend/code-block"
+      ],
+      "dependencies": [
+        "lucide-react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/trace.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "code-block",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "deanjstone/frontend/button",
+        "deanjstone/frontend/use-highlighted-code"
+      ],
+      "dependencies": [
+        "class-variance-authority",
+        "lucide-react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/code-block.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "use-highlighted-code",
+      "type": "registry:hook",
+      "registryDependencies": [
+        "deanjstone/frontend/highlighter"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/hooks/use-highlighted-code.ts",
+          "type": "registry:hook"
+        }
+      ]
+    },
+    {
+      "name": "highlighter",
+      "type": "registry:lib",
+      "dependencies": [
+        "shiki"
+      ],
+      "files": [
+        {
+          "path": "registry/lib/highlighter.tsx",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "graph-3d",
+      "type": "registry:ui",
+      "title": "graph-3d",
+      "description": "A 3D force-directed graph as a slowly turning orb: orbit, zoom, hover tooltip, click to focus, highlight, theme-token colours and a reduced-motion path. three.js is lazy-loaded.",
+      "registryDependencies": [
+        "deanjstone/frontend/graph-3d-core",
+        "deanjstone/frontend/graph-3d-engine"
+      ],
+      "dependencies": [
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/graph-3d.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "graph-3d-engine",
+      "type": "registry:lib",
+      "registryDependencies": [
+        "deanjstone/frontend/graph-3d-core"
+      ],
+      "dependencies": [
+        "three",
+        "d3-force-3d"
+      ],
+      "devDependencies": [
+        "@types/three"
+      ],
+      "files": [
+        {
+          "path": "registry/lib/graph-3d-engine.ts",
+          "type": "registry:lib"
+        },
+        {
+          "path": "registry/lib/d3-force-3d.d.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "graph-3d-core",
+      "type": "registry:lib",
+      "files": [
+        {
+          "path": "registry/lib/graph-3d-core.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "questionnaire",
+      "type": "registry:ui",
+      "registryDependencies": [
+        "deanjstone/frontend/button"
+      ],
+      "dependencies": [
+        "@shadcn/react@^0.3.1",
+        "lucide-react",
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/ui/questionnaire.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "design-check",
+      "type": "registry:file",
+      "files": [
+        {
+          "path": "registry/design-check/design-detect.sh",
+          "type": "registry:file",
+          "target": "~/scripts/design-detect.sh"
+        },
+        {
+          "path": "registry/design-check/design-rules.mjs",
+          "type": "registry:file",
+          "target": "~/scripts/design-rules.mjs"
+        },
+        {
+          "path": "registry/design-check/registry-stale.mjs",
+          "type": "registry:file",
+          "target": "~/scripts/registry-stale.mjs"
+        },
+        {
+          "path": "registry/design-check/design-detect.yml",
+          "type": "registry:file",
+          "target": "~/.github/workflows/design-detect.yml"
+        }
+      ]
+    },
+    {
+      "name": "app-html-head",
+      "type": "registry:file",
+      "files": [
+        {
+          "path": "registry/app-html-head/app-html-head.html",
+          "type": "registry:file",
+          "target": "~/app-html-head.html"
+        }
+      ]
+    },
+    {
+      "name": "links-data",
+      "type": "registry:file",
+      "title": "myargus links registry data",
+      "description": "links.json: every myargus.cc and tailnet host, app, route and status (ADR-0004). Vendored at the repo root; link-check compares it with frontend's.",
+      "files": [
+        {
+          "path": "registry/links/links.json",
+          "type": "registry:file",
+          "target": "~/links.json"
+        }
+      ]
+    },
+    {
+      "name": "links-core",
+      "type": "registry:lib",
+      "title": "links builders",
+      "description": "The URL builders behind the links registry. Import from links, not from here.",
+      "files": [
+        {
+          "path": "registry/lib/links-core.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "links",
+      "type": "registry:lib",
+      "title": "myargus links",
+      "description": "appUrl, routeUrl, apiUrl, mcpUrl, tailnetUrl, switcherApps and COOKIE_DOMAIN, generated from links.json (ADR-0004).",
+      "registryDependencies": [
+        "deanjstone/frontend/links-core"
+      ],
+      "files": [
+        {
+          "path": "registry/lib/links.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "links-sh",
+      "type": "registry:file",
+      "title": "links bash helper",
+      "description": "scripts/links.sh: build a URL from links.json with jq, for deploy scripts and hooks.",
+      "registryDependencies": [
+        "deanjstone/frontend/links-data"
+      ],
+      "files": [
+        {
+          "path": "registry/links/links.sh",
+          "type": "registry:file",
+          "target": "~/scripts/links.sh"
+        }
+      ]
+    },
+    {
+      "name": "link-check",
+      "type": "registry:file",
+      "title": "link-check",
+      "description": "Bans myargus.cc and tailnet host literals in code, fails on retired hosts, and checks config and the vendored registry against links.json. Report mode first, then block.",
+      "registryDependencies": [
+        "deanjstone/frontend/links-data"
+      ],
+      "files": [
+        {
+          "path": "registry/links/link-check.sh",
+          "type": "registry:file",
+          "target": "~/scripts/link-check.sh"
+        },
+        {
+          "path": "registry/links/link-check-config.mjs",
+          "type": "registry:file",
+          "target": "~/scripts/link-check-config.mjs"
+        },
+        {
+          "path": "registry/links/link-check.yml",
+          "type": "registry:file",
+          "target": "~/.github/workflows/link-check.yml"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "tooltip",
+  "dependencies": [
+    "@ui-sdk/core@0.1.0-beta.17",
+    "@ui-sdk/react@0.1.0-beta.17",
+    "cn@^0.5.0"
+  ],
+  "files": [
+    {
+      "path": "registry/base-nova/ui/tooltip.tsx",
+      "content": "\"use client\"\n\nimport {\n  Tooltip as TooltipRoot,\n  TooltipArrow,\n  TooltipContent as TooltipPopup,\n  TooltipTrigger as TooltipTriggerPart,\n} from \"@ui-sdk/react/tooltip\"\nimport * as React from \"react\"\n\nimport { cn } from \"cn\"\n\n// The SDK has no provider: a tooltip that opens soon after another opens at once by itself. The\n// provider stays so existing trees keep working, and hands its delay and closeDelay to the\n// tooltips under it (Base UI's provider did the same, with delay 0 unless you set it).\nconst TooltipDelayContext = React.createContext<{ delay?: number; closeDelay?: number }>({})\n\nfunction TooltipProvider({\n  delay = 0,\n  closeDelay,\n  children,\n}: {\n  delay?: number\n  closeDelay?: number\n  children?: React.ReactNode\n}) {\n  const value = React.useMemo(() => ({ delay, closeDelay }), [delay, closeDelay])\n  return <TooltipDelayContext.Provider value={value}>{children}</TooltipDelayContext.Provider>\n}\n\nfunction Tooltip({ delay, closeDelay, ...props }: React.ComponentProps<typeof TooltipRoot>) {\n  const provided = React.useContext(TooltipDelayContext)\n  return <TooltipRoot delay={delay ?? provided.delay} closeDelay={closeDelay ?? provided.closeDelay} {...props} />\n}\n\nfunction TooltipTrigger({ ...props }: React.ComponentProps<typeof TooltipTriggerPart>) {\n  return <TooltipTriggerPart {...props} />\n}\n\nfunction TooltipContent({\n  className,\n  side = \"top\",\n  sideOffset = 4,\n  align = \"center\",\n  alignOffset = 0,\n  children,\n  ...props\n}: React.ComponentProps<typeof TooltipPopup>) {\n  return (\n    <TooltipPopup\n      align={align}\n      alignOffset={alignOffset}\n      side={side}\n      sideOffset={sideOffset}\n      className={cn(\n        \"z-50 inline-flex w-fit max-w-xs origin-(--transform-origin) items-center gap-1.5 rounded-md bg-foreground px-3 py-1.5 text-xs text-background has-data-[slot=kbd]:pr-1.5 data-[side=bottom]:slide-in-from-top-2 data-[side=left]:slide-in-from-right-2 data-[side=right]:slide-in-from-left-2 data-[side=top]:slide-in-from-bottom-2 **:data-[slot=kbd]:relative **:data-[slot=kbd]:isolate **:data-[slot=kbd]:z-50 **:data-[slot=kbd]:rounded-sm data-open:animate-in data-open:fade-in-0 data-open:zoom-in-95 data-closed:animate-out data-closed:fade-out-0 data-closed:zoom-out-95\",\n        className\n      )}\n      {...props}\n    >\n      {children}\n      <TooltipArrow className=\"z-50 size-2.5 translate-y-[calc(-50%-2px)] rotate-45 rounded-[2px] bg-foreground fill-foreground data-[side=bottom]:top-1 data-[side=left]:top-1/2! data-[side=left]:-right-1 data-[side=left]:-translate-y-1/2 data-[side=right]:top-1/2! data-[side=right]:-left-1 data-[side=right]:-translate-y-1/2 data-[side=top]:-bottom-2.5\" />\n    </TooltipPopup>\n  )\n}\n\nexport { Tooltip, TooltipTrigger, TooltipContent, TooltipProvider }\n",
+      "type": "registry:ui"
+    }
+  ],
+  "type": "registry:ui"
+}

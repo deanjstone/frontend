@@ -1,0 +1,11 @@
+# gitleaks fingerprints to ignore (gitleaks 8.24+ reads this file from the repo
+# root, whatever --config it runs with). The global pre-commit hook (machine-room
+# hooks/git/pre-commit) scans with the pinned guardrails config, which carries no
+# repo path allowlists, so it flags the tailnet hostname inside the regenerated
+# registry payloads. frontend's own .gitleaks.toml allowlists those paths by the
+# owner decision in #242: the public links registry publishes the tailnet host.
+# These are the regenerated payload lines, so the finding is a false positive
+# on every links revision bump until the guardrails copy grows per-repo path
+# allowlists.
+r/links-data.json:tailnet-hostname:9
+r/links.json:tailnet-hostname:12

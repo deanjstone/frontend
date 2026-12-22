@@ -1,0 +1,23 @@
+{
+  "name": "links-module",
+  "generator": {
+    "hash": "fcbf2bf17f3e1795a303b30df6c0c46cfdcade855278d6b2014fc1c3d752bc49",
+    "files": {
+      "scripts/links/generate.mjs": "0f652daf2aacd522e573ec5b64a765d4d2de748d38906863a42d59fbe8c10657",
+      "scripts/links/registry.mjs": "19a5e6f96021433f978ea511bc2dffd13d92555c5804e76021d351d2554ba962"
+    }
+  },
+  "input": {
+    "hash": "cdbc344054a9f1a28b470cad72b53dc8e8b042e16f4f482c18af85a34add58b6",
+    "files": {
+      "registry/links/links.json": "4384341bfbf33cd25d47a5876b9824106643675799732b60b0738722629c3e53"
+    }
+  },
+  "output": {
+    "hash": "a1fd3e5db47d4d7f90ddb686deedbe97c378289edd453fcaee08bfae3df5e04e",
+    "files": {
+      "registry/lib/links.ts": "f2cba359e91d1aa245b75a487d588f2a6305d81f3f696b33ffb71c4b429657f7"
+    }
+  },
+  "pins": {}
+}
