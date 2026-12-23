@@ -3265,10 +3265,7 @@
       "name": "link-check",
       "type": "registry:file",
       "title": "link-check",
-      "description": "Bans myargus.cc and tailnet host literals in code, fails on retired hosts, and checks config and the vendored registry against links.json. Report mode first, then block.",
-      "registryDependencies": [
-        "deanjstone/frontend/links-data"
-      ],
+      "description": "Bans myargus.cc and tailnet host literals in code, fails on retired hosts, and checks config and the vendored registry against links.json. Does not ship links.json: bring your own. Report mode first, then block.",
       "files": [
         {
           "path": "registry/links/link-check.sh",
