@@ -3,7 +3,7 @@
 import { execFileSync, spawnSync } from "node:child_process"
 import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs"
 import { tmpdir } from "node:os"
-import { dirname, join } from "node:path"
+import { dirname, join, relative } from "node:path"
 import { fileURLToPath } from "node:url"
 import { afterEach, beforeEach, describe, expect, it } from "vitest"
 
@@ -162,6 +162,46 @@ describe("vendored registry drift", () => {
     expect(check().counts.drift).toBe(1)
   })
 
+  it("ignores a different tailnet host", () => {
+    bump(repo, current, { tailnetHost: "other.invented-tailnet.ts.net" })
+    expect(check(["--mode", "block"]).counts.drift).toBe(0)
+  })
+
+  it("still finds another difference beside the tailnet host", () => {
+    bump(upstream, current, { tailnetHost: "other.invented-tailnet.ts.net", domain: "example.org" })
+    expect(check().counts.drift).toBe(1)
+  })
+
+  it.each([
+    ["an absolute path", () => join(upstream, "links.json")],
+    ["a path relative to the caller", () => relative(repo, join(upstream, "links.json"))],
+  ])("compares against a caller's file given as %s", (_name, source) => {
+    expect(check([], { LINKS_UPSTREAM: source() }).counts.drift).toBe(0)
+    bump(upstream, current + 1)
+    const run = check([], { LINKS_UPSTREAM: source() })
+    expect(run.counts.drift).toBe(1)
+    expect(run.out).toContain("links.json is at revision")
+    expect(run.out).toContain(join(upstream, "links.json").split("/").pop())
+  })
+
+  it.each([
+    ["is missing", "missing.json"],
+    ["holds no registry", "empty.json"],
+  ])("stops when the caller's file %s", (_name, file) => {
+    writeFileSync(join(upstream, "empty.json"), "{}")
+    const run = check([], { LINKS_UPSTREAM: join(upstream, file) })
+    expect(run.code).toBe(2)
+    expect(run.err).toContain(file)
+  })
+
+  it("never suggests an add command, which would write the public placeholders", () => {
+    bump(upstream, current + 1)
+    const behind = check()
+    rmSync(join(repo, "links.json"))
+    const absent = check()
+    expect(behind.out + absent.err).not.toContain("shadcn add")
+  })
+
   it("passes when the vendored copy is ahead", () => {
     bump(repo, current + 2)
     expect(check().counts.drift).toBe(0)
@@ -248,6 +288,15 @@ describe("report", () => {
   it("falls back to the directory name when the repo has no origin", () => {
     const run = check([], { LINK_CHECK_REPO: "" })
     expect(run.out).toMatch(/^link-check: summary link-check-repo-\S+ /m)
+  })
+})
+
+describe("the shipped registry item", () => {
+  it("does not pull links-data, so re-vendoring keeps the repo's own links.json", () => {
+    const { items } = JSON.parse(readFileSync(join(root, "registry.json"), "utf8")) as { items: { name: string; registryDependencies?: string[] }[] }
+    const item = items.find(({ name }) => name === "link-check")
+    expect(item).toBeDefined()
+    expect(item?.registryDependencies ?? []).not.toContain("deanjstone/frontend/links-data")
   })
 })
 
