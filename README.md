@@ -1573,11 +1573,14 @@ workflow's `LINK_CHECK_MODE` to `block` when a repo reads 0. Counts are lines.
 | `literal` | A tracked line names the domain or the tailnet host. Exempt: markdown, test files and fixtures, lockfiles, changelogs, wrangler config, `_redirects`/`_headers`, files carrying the `link-check:vendored` marker in their first 10 lines, and globs in `.link-check-ignore` |
 | `retired` | A literal that names a retired host (a subset of `literal`) |
 | `config` | Vite `base`, router `basename`, manifest `start_url`/`scope`, a wrangler route or `_redirects` target that `links.json` does not hold. Textual, so it catches the common slips only |
-| `drift` | The vendored `links.json` is behind the data source's, or differs at the same revision. `tailnetHost` is not compared. An unreachable URL is reported and passes; an unreadable file exits 2 |
+| `drift` | The vendored `links.json` is behind the data source's revision. With `LINKS_UPSTREAM` set, it also fails when the content differs at the same revision. `tailnetHost` is never compared. An unreachable URL is reported and passes; an unreadable file exits 2 |
 
-The data source is this repo's public `links.json`, which holds placeholders.
-Set `LINKS_UPSTREAM` to a URL or a file to compare against another, such as a
-private copy: `LINKS_UPSTREAM=/path/to/links.json bash scripts/link-check.sh`.
+The default data source is this repo's public `links.json`, which holds
+placeholders, so the drift check compares revision numbers only. A consumer's
+copy differs from it on purpose (names, hosts, notes, routes), and a same-revision
+difference against it is not drift.
+Set `LINKS_UPSTREAM` to a URL or a file to run the full comparison against
+another source, such as a private copy: `LINKS_UPSTREAM=/path/to/links.json bash scripts/link-check.sh`.
 `link-check` ships no `links.json`, so adding it again keeps yours. Do not add
 `links-data` from here over real data.
 
