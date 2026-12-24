@@ -17,12 +17,15 @@
 #   retired  a literal that names a host links.json marks retired
 #   config   Vite base, router basename, manifest start_url/scope, wrangler host
 #            and path, or a _redirects target that links.json does not hold
-#   drift    the vendored links.json is behind the data source's, or differs from
-#            it. tailnetHost is not compared: the public copy holds a placeholder
+#   drift    the vendored links.json is behind the data source's revision, or, when
+#            LINKS_UPSTREAM is set, differs from it at the same revision.
+#            tailnetHost is never compared: the public copy holds a placeholder
 #
-# The data source is frontend's public links.json. LINKS_UPSTREAM names another:
-# a URL, or a file (a relative path is read from the caller's directory). An
-# unreachable URL is reported and passes; an unreadable file exits 2.
+# The data source is frontend's public links.json: revisions only, because the
+# public copy holds placeholders and a consumer's copy differs on purpose.
+# LINKS_UPSTREAM names another source for the full comparison: a URL, or a file
+# (a relative path is read from the caller's directory). An unreachable URL is
+# reported and passes; an unreadable file exits 2.
 #
 # Exempt from literal and retired: markdown, test files and fixtures, lockfiles,
 # changelogs, wrangler config and _redirects/_headers (the config check covers
@@ -159,7 +162,7 @@ if read_upstream; then
   theirs="$(jq -r '.revision' "$scratch/upstream.json")"
   if [[ $mine -lt $theirs ]]; then
     drift_lines+=("links.json is at revision $mine, $source_name is at revision $theirs: copy links.json from your links data source")
-  elif [[ $mine -eq $theirs ]] && [[ "$(jq -S 'del(.tailnetHost)' "$registry")" != "$(jq -S 'del(.tailnetHost)' "$scratch/upstream.json")" ]]; then
+  elif [[ $mine -eq $theirs && -n ${LINKS_UPSTREAM:-} ]] && [[ "$(jq -S 'del(.tailnetHost)' "$registry")" != "$(jq -S 'del(.tailnetHost)' "$scratch/upstream.json")" ]]; then
     drift_lines+=("links.json differs from $source_name at the same revision $mine: edit it in the data source, not here")
   fi
 elif [[ $upstream != *://* ]]; then
