@@ -1,7 +1,7 @@
 // @vitest-environment node
 
 import { execFileSync, spawnSync } from "node:child_process"
-import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs"
+import { chmodSync, copyFileSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs"
 import { tmpdir } from "node:os"
 import { dirname, join, relative } from "node:path"
 import { fileURLToPath } from "node:url"
@@ -47,9 +47,47 @@ function check(args: string[] = [], env: Record<string, string> = {}): Run {
     encoding: "utf8",
     env: { ...process.env, LINK_CHECK_REPO: "fixture", LINKS_UPSTREAM: `file://${upstream}/links.json`, ...env },
   })
+  return toRun(result)
+}
+
+function toRun(result: ReturnType<typeof spawnSync<"utf8">>): Run {
   const summary = result.stdout.match(/^link-check: summary (\S+) (.*)$/m)
   const counts = Object.fromEntries((summary?.[2] ?? "").split(" ").map((pair) => pair.split("=")).map(([k, v]) => [k, Number.isNaN(Number(v)) ? v : Number(v)]))
   return { code: result.status, out: result.stdout, err: result.stderr, counts }
+}
+
+// The default source is a URL, which the script fetches with curl. This stub
+// curl serves the local upstream copy instead, so the default path runs offline.
+const CURL_STUB = `#!/usr/bin/env bash
+while [[ $# -gt 0 ]]; do
+  if [[ $1 == -o ]]; then out="$2"; fi
+  shift
+done
+cp "$LINK_CHECK_TEST_UPSTREAM" "$out"
+`
+
+function checkAgainstDefault(args: string[] = []): Run {
+  const stubDir = mkdtempSync(join(tmpdir(), "link-check-curl-"))
+  try {
+    writeFileSync(join(stubDir, "curl"), CURL_STUB)
+    chmodSync(join(stubDir, "curl"), 0o755)
+    execFileSync("git", ["add", "-A"], { cwd: repo })
+    const inherited: Record<string, string | undefined> = { ...process.env }
+    delete inherited.LINKS_UPSTREAM
+    const result = spawnSync("bash", ["scripts/link-check.sh", ...args], {
+      cwd: repo,
+      encoding: "utf8",
+      env: {
+        ...inherited,
+        PATH: `${stubDir}:${process.env.PATH ?? ""}`,
+        LINK_CHECK_REPO: "fixture",
+        LINK_CHECK_TEST_UPSTREAM: join(upstream, "links.json"),
+      },
+    })
+    return toRun(result)
+  } finally {
+    rmSync(stubDir, { recursive: true, force: true })
+  }
 }
 
 describe("literal ban", () => {
@@ -157,9 +195,23 @@ describe("vendored registry drift", () => {
     expect(check(["--mode", "block"]).code).toBe(1)
   })
 
-  it("fails when the same revision holds different content", () => {
+  it("fails when the same revision holds different content, against a caller's source", () => {
     bump(upstream, current, { domain: "example.org" })
     expect(check().counts.drift).toBe(1)
+  })
+
+  it("passes different content at the same revision against the default source", () => {
+    bump(upstream, current, { domain: "example.org", tailnetHost: "other.invented-tailnet.ts.net" })
+    const run = checkAgainstDefault()
+    expect(run.code).toBe(0)
+    expect(run.counts.drift).toBe(0)
+  })
+
+  it("still reports an older revision against the default source", () => {
+    bump(upstream, current + 1)
+    const run = checkAgainstDefault()
+    expect(run.counts.drift).toBe(1)
+    expect(run.out).toMatch(new RegExp(`link-check: drift .*revision ${current}.*revision ${current + 1}`))
   })
 
   it("ignores a different tailnet host", () => {
