@@ -1,0 +1,15 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "status-strip",
+  "dependencies": [
+    "cn@^0.5.0"
+  ],
+  "files": [
+    {
+      "path": "registry/base-nova/blocks/status-strip.tsx",
+      "content": "import * as React from \"react\"\nimport { cn } from \"cn\"\n\n// A solid strip over the iPhone status bar area for pages with no app shell (login,\n// focus and other bare pages). iOS drops its own top blur only when a solid element\n// over 10px tall sits there, so the 12px floor keeps it above that at every text size.\nexport const statusStripClass =\n  \"pointer-events-none fixed inset-x-0 top-0 z-40 h-[calc(env(safe-area-inset-top)+max(0.75rem,12px))] bg-background\"\n\ntype StatusStripProps = {\n  className?: string\n}\n\nexport const StatusStrip = ({ className }: StatusStripProps) => (\n  <div data-slot=\"status-strip\" aria-hidden=\"true\" className={cn(statusStripClass, className)} />\n)\n",
+      "type": "registry:component"
+    }
+  ],
+  "type": "registry:block"
+}

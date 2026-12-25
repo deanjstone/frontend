@@ -710,7 +710,8 @@ room to leave for window controls. Three environments write to
   `apple-mobile-web-app-status-bar-style` to `black-translucent`: it keeps
   iOS's blur under the status bar on every page. Use `default`. The shell's
   status fill is over 10px tall so iOS reads its colour and drops the blur
-  (issue #10).
+  (issue #10). Pages with no app shell (login, focus) render `status-strip`,
+  which carries the same fill.
 - `.wco`: an Electron shell that exposes native titlebar control geometry
   adds this class, and every geometry token switches to reading
   `env(titlebar-area-*)` so the shell's topbar clears the real window
