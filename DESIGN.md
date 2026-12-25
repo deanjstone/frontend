@@ -706,7 +706,11 @@ room to leave for window controls. Three environments write to
   it.
 - `@media (display-mode: standalone)`: an installed PWA owns the full screen
   down to the device status bar, so the shell clears
-  `env(safe-area-inset-top)` itself.
+  `env(safe-area-inset-top)` itself. Do not set
+  `apple-mobile-web-app-status-bar-style` to `black-translucent`: it keeps
+  iOS's blur under the status bar on every page. Use `default`. The shell's
+  status fill is over 10px tall so iOS reads its colour and drops the blur
+  (issue #10).
 - `.wco`: an Electron shell that exposes native titlebar control geometry
   adds this class, and every geometry token switches to reading
   `env(titlebar-area-*)` so the shell's topbar clears the real window
