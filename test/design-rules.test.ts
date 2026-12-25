@@ -257,3 +257,27 @@ describe("the command line", () => {
     expect(run().status).toBe(2)
   })
 })
+
+describe("status-bar-translucent", () => {
+  it("fails black-translucent in a head meta tag and in a status bar prop", () => {
+    expect(
+      rulesFor("a.html", `<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />`),
+    ).toContain("status-bar-translucent")
+    expect(rulesFor("a.tsx", `<Head statusBar="black-translucent" />`)).toContain("status-bar-translucent")
+  })
+
+  it("passes the default status bar and prose that only mentions the word in a comment-free way", () => {
+    expect(
+      rulesFor("a.html", `<meta name="apple-mobile-web-app-status-bar-style" content="default" />`),
+    ).not.toContain("status-bar-translucent")
+  })
+
+  it("honours the design-rules-ignore marker on the line above", () => {
+    expect(
+      rulesFor(
+        "a.html",
+        `<!-- design-rules-ignore -->\n<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />`,
+      ),
+    ).not.toContain("status-bar-translucent")
+  })
+})

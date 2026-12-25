@@ -15,6 +15,7 @@
 //   side-inset-without-floor  env(safe-area-inset-left|right) with no non-zero floor
 //   form-text-under-16        a form control under 16px at any breakpoint
 //   focus-ring-alpha-only     a focus indicator that is only a translucent ring
+//   status-bar-translucent    black-translucent as a status bar style
 //
 // The checks are textual. They read class strings and CSS declarations, not the
 // rendered page, so they catch the common slips, not every possible one. A line that
@@ -274,7 +275,21 @@ const focusRingAlphaOnly = (file, text) => {
   )
 }
 
-const RULES = [viewportHeightUnit, viewportFitCover, fixedWithoutSafeEdge, sideInsetWithoutFloor, formTextUnder16, focusRingAlphaOnly]
+// iOS keeps its own blur under the status bar for black-translucent on every page, so
+// the status bar style must stay default (DESIGN.md, safe-area section).
+const statusBarTranslucent = (file, text) => {
+  const matches = []
+  for (const match of text.matchAll(/black-translucent/g)) matches.push(match.index)
+  return findings(
+    file,
+    text,
+    "status-bar-translucent",
+    "black-translucent keeps iOS's blur under the status bar on every page. Use the default status bar style.",
+    matches,
+  )
+}
+
+const RULES = [viewportHeightUnit, viewportFitCover, fixedWithoutSafeEdge, sideInsetWithoutFloor, formTextUnder16, focusRingAlphaOnly, statusBarTranslucent]
 
 export function checkSource(file, text) {
   return RULES.flatMap((rule) => rule(file, text)).sort((a, b) => a.line - b.line || a.rule.localeCompare(b.rule))
