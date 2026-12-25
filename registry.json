@@ -1779,6 +1779,19 @@
       ]
     },
     {
+      "name": "status-strip",
+      "type": "registry:block",
+      "dependencies": [
+        "cn@^0.5.0"
+      ],
+      "files": [
+        {
+          "path": "registry/base-nova/blocks/status-strip.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
       "name": "app-shell",
       "type": "registry:block",
       "registryDependencies": [
