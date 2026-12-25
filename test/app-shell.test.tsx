@@ -215,7 +215,7 @@ describe("AppShell", () => {
       expect(fill.className).toContain("fixed")
       expect(fill.className).toContain("top-0")
       expect(fill.className).toContain("bg-background")
-      expect(fill.className).toContain("h-[calc(env(safe-area-inset-top)+0.75rem)]")
+      expect(fill.className).toContain("h-[calc(env(safe-area-inset-top)+max(0.75rem,12px))]")
       expect(fill.className).toContain("pointer-events-none")
     })
 
