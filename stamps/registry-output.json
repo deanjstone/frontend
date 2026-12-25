@@ -7,11 +7,11 @@
     }
   },
   "input": {
-    "hash": "a1a3c835a99c6f928859dae2365bac451ae707eebcef1120392a1a9e01ce3e11",
+    "hash": "c1e61a5014ad9909644c32fea593dc7e59258a94e70639ae66588c6fdc55a004",
     "files": {
       "registry.json": "e4844305d1b82e8bc45e20705d608eec595affe4e601db6ddbc27ae9a5b8498d",
       "registry/app-html-head/app-html-head.html": "d0a957059db004b4926d8aea3d7cfa4ff71912d6af71da2132971b449b6d8fa6",
-      "registry/base-nova/blocks/app-shell.tsx": "efa757415bd060c5a07a75a5dc036aa767e2f554f5ea7fde85cd5d6949b30fd4",
+      "registry/base-nova/blocks/app-shell.tsx": "4b25bfe478f58399c5ddf4a556c119df027472c17a8efdd92c30a40ddf6545a5",
       "registry/base-nova/blocks/app-switcher.tsx": "f18f266af4297c18d717ba73e2ec3d558c58232395a9511fbe43d182475d392e",
       "registry/base-nova/blocks/app-tile-grid.tsx": "98a85a73e2659c802bddf3f6d09a5524184a7e21ab7f39ad1927bce341ad417e",
       "registry/base-nova/blocks/card-list.tsx": "8563dc2a483bd0816868bc9ab191a752081a828516432b6ee501e1c240151fc8",
@@ -145,13 +145,13 @@
     }
   },
   "output": {
-    "hash": "513961321cfaf002c41d0883eaead6a6202cab3430b2453bc4ea2a3b3ee7b4bc",
+    "hash": "eeaf0321d0369ad0871c0e518d112628953342216e3f2a3ed01a71d8befc0cfd",
     "files": {
       "r/accordion.json": "520dc8d11031fbc0f6064a4d40f51f0c4989c5a27cb7b62c3d02b923f9fae897",
       "r/alert-dialog.json": "bf8434aaf3c2767efbe881ca0d7a8f68def8477bc3b0806118a7b22b86dbe145",
       "r/alert.json": "fd525b54c27e3ee9207c323d8375f6c18f599a870fe7f58f92243f0e9fc198d8",
       "r/app-html-head.json": "c47e72f9b9abbfa3bce4e893ebdd038e09e28e29a044cd84dcbbcf89ca1f665f",
-      "r/app-shell.json": "ec03f08a96a8a9be3c12ac83f16b4ac95e2a2d91e710820910045a91c241d9b9",
+      "r/app-shell.json": "4462b90e7992f530150c3842d140f1d624f6c615bfba4c9a93847a9b6f9bbd19",
       "r/app-switcher.json": "79cf486c87d270a1490887812c084fc896ffc5fc1696b29ed51e6221f9d0d96b",
       "r/app-tile-grid.json": "a5c87d161b924b430944c1fe47375e67c6374177002715351b1ee276ee1338e3",
       "r/aspect-ratio.json": "8703089408eb43664ebb11e1f01d2c38362832f16ff2d32344725e5fb097e654",
