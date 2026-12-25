@@ -466,7 +466,7 @@ function AppShell({
           data-slot="app-shell-status-fill"
           aria-hidden="true"
           className={cn(
-            "pointer-events-none fixed inset-x-0 top-0 z-40 h-[calc(env(safe-area-inset-top)+0.5rem)] bg-background",
+            "pointer-events-none fixed inset-x-0 top-0 z-40 h-[calc(env(safe-area-inset-top)+0.75rem)] bg-background",
             !focus && "lg:left-64"
           )}
         />
