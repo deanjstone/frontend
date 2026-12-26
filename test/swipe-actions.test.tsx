@@ -216,6 +216,29 @@ describe("SwipeActions", () => {
 
       expect(cardClick).not.toHaveBeenCalled()
     })
+
+    it("does not swallow the next real tap when a swipe left no click behind", () => {
+      const cardClick = vi.fn()
+      const { container } = render(
+        <SwipeActions right={archive}>
+          <Card onClick={cardClick} />
+        </SwipeActions>,
+      )
+      const surface = container.querySelector("[data-slot=swipe-actions]") as HTMLElement
+      const base = { pointerType: "touch", pointerId: 7, button: 0 }
+
+      // A touch drag that produces no click.
+      fireEvent.pointerDown(surface, { ...base, clientX: 200, clientY: 100 })
+      fireEvent.pointerMove(surface, { ...base, clientX: 240, clientY: 100 })
+      fireEvent.pointerUp(surface, { ...base, clientX: 240, clientY: 100 })
+
+      // The next tap on the same card.
+      fireEvent.pointerDown(surface, { ...base, clientX: 200, clientY: 100 })
+      fireEvent.pointerUp(surface, { ...base, clientX: 200, clientY: 100 })
+      fireEvent.click(container.querySelector("[data-slot=own-card]")!)
+
+      expect(cardClick).toHaveBeenCalledTimes(1)
+    })
   })
 
   describe("keyboard and screen reader (frontend#316: every action without a swipe)", () => {
