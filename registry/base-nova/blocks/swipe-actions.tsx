@@ -117,6 +117,8 @@ function SwipeActions({ children, left, right, className, ...props }: SwipeActio
 
   const onPointerDown = React.useCallback((event: React.PointerEvent<HTMLDivElement>) => {
     if (event.pointerType === "mouse" && event.button !== 0) return
+    // A drag's click, if the browser sends one, comes before the next press: a press starts clean.
+    swallowedClick.current = false
     gesture.current = { pointerId: event.pointerId, x: event.clientX, y: event.clientY, axis: null }
     setDragging(true)
     // Keep the gesture when a fast finger outruns the card. The browser's scroll still wins:
