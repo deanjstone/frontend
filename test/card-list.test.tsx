@@ -261,22 +261,49 @@ describe("CardListItem", () => {
       })
     })
 
-    it("lets the title and the branch cut off, and keeps status, check and time whole", () => {
+    it("wraps the title and never cuts it off, so the details are what truncate first", () => {
       render(
         <CardListItem compact title={LONG_TITLE} branch={LONG_BRANCH} status="Working" check="Running" time="now" />,
       )
 
       const title = document.querySelector("[data-slot=card-list-item-title]")!
-      expect(title.className).toContain("truncate")
-      expect(title.className).not.toContain("wrap-anywhere")
+      expect(title.className).toContain("wrap-anywhere")
+      expect(title.className).toContain("min-w-0")
+      expect(title.className).not.toMatch(/\btruncate\b/)
       expect(title.textContent).toBe(LONG_TITLE)
       const branch = document.querySelector("[data-slot=card-list-item-branch]")!
       expect(branch.className).toContain("truncate")
       expect(branch.className).toContain("min-w-0")
+      expect(branch.className).not.toContain("font-mono")
       expect(branch.textContent).toBe(LONG_BRANCH)
       for (const text of ["Working", "Running", "now"]) {
         expect(screen.getByText(text).className).toContain("shrink-0")
       }
+    })
+
+    it("stacks the title above the details below sm, and sets them side by side from sm up", () => {
+      const { container } = render(<CardListItem compact title="T" status="Active" branch="chore/x" time="1w" />)
+
+      const row = container.querySelector("[data-slot=card-list-item-row]")!
+      expect(row.className).toContain("flex-col")
+      expect(row.className).toContain("sm:flex-row")
+      const title = container.querySelector("[data-slot=card-list-item-title]")!
+      expect(title.className).toContain("w-full")
+      expect(title.className).toContain("sm:flex-1")
+      const details = container.querySelector("[data-slot=card-list-item-details]")!
+      expect(details.className).toContain("min-w-0")
+      expect(details.className).toContain("w-full")
+      expect(details.className).toContain("sm:max-w-[50%]")
+      expect(details.contains(screen.getByText("chore/x"))).toBe(true)
+      expect(details.contains(title)).toBe(false)
+    })
+
+    it("keeps the title wrapping at a 390 px phone, with the details in their own box beside or below it", () => {
+      render(<CardListItem compact title={LONG_TITLE} branch={LONG_BRANCH} status="Working" time="now" />)
+
+      const title = document.querySelector("[data-slot=card-list-item-title]")!
+      expect(title.className).not.toMatch(/\btruncate\b|text-ellipsis/)
+      expect(title.className).toContain("wrap-anywhere")
     })
 
     it("is off by default: the two-row card wraps and never cuts off", () => {
