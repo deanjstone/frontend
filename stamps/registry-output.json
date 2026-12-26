@@ -7,11 +7,11 @@
     }
   },
   "input": {
-    "hash": "2de04968354308a1a9177dd5848405550b3ab8e9c4461586d4e23aab19ac5ca9",
+    "hash": "cc4ee8423fd26c3912780bca4fa58e9845a5ce3f7f9e1694b88b675451b82d92",
     "files": {
       "registry.json": "67aeebe06302ebef14d7927aaabdf14e8226dfd31f092e4b1aa97c6a022a8bad",
       "registry/app-html-head/app-html-head.html": "d0a957059db004b4926d8aea3d7cfa4ff71912d6af71da2132971b449b6d8fa6",
-      "registry/base-nova/blocks/app-shell.tsx": "78de6dcf5b9627772201e9114eb4e6b94c26fe8e0695ee336c9427bf496d39ad",
+      "registry/base-nova/blocks/app-shell.tsx": "93bf5305b159c1cc40cb96dd7e24f327bc4cde75fed4a7c56701f27a5a7ffb6b",
       "registry/base-nova/blocks/app-switcher.tsx": "f18f266af4297c18d717ba73e2ec3d558c58232395a9511fbe43d182475d392e",
       "registry/base-nova/blocks/app-tile-grid.tsx": "98a85a73e2659c802bddf3f6d09a5524184a7e21ab7f39ad1927bce341ad417e",
       "registry/base-nova/blocks/card-list.tsx": "8563dc2a483bd0816868bc9ab191a752081a828516432b6ee501e1c240151fc8",
@@ -19,7 +19,7 @@
       "registry/base-nova/blocks/file-diff.tsx": "5cfea747f897a9ba7987397c51c6649da42499ae85f9f776af9d7fb423cac18e",
       "registry/base-nova/blocks/filter-builder.tsx": "ec61c3641ed7e715ee3558564a7aa951fe8ad827dfc92d3d3f8d773c4423bc27",
       "registry/base-nova/blocks/filter-row.tsx": "919fa373d415a01748211fbeec97a03b69b492e6c5b633039bba68b3753e97e5",
-      "registry/base-nova/blocks/focus-back.tsx": "67359def6e50525133a436e24026aaff43fd14de6d9bcbbc79d2abc6629d1017",
+      "registry/base-nova/blocks/focus-back.tsx": "aed6d2773dd4e1ede9338e06d4904cda95e19ec91b0bb743b91b3df1e308d19f",
       "registry/base-nova/blocks/grouped-list.tsx": "e2ad706ed515f66f0938c054bce9c0c4a427de051af99f3117eeba632b8e24ca",
       "registry/base-nova/blocks/issue-row.tsx": "4f2f2c7db6e4693fa11c28a28fa439ca0b7b0daaf5f10435673ce0579d497491",
       "registry/base-nova/blocks/login.tsx": "1435ee7adbf9ecce7b71924b07f08aad2c3e0c3e5fea9a7164baadb8cd10131e",
@@ -146,13 +146,13 @@
     }
   },
   "output": {
-    "hash": "69c4f57cbe1f14c2b5814859ae75bc8844292ca7890af8b4878bdcf909e74e69",
+    "hash": "db9843488a4e73c1090c73c375893a15be72c2f58e327ac3833af69e31ec270f",
     "files": {
       "r/accordion.json": "520dc8d11031fbc0f6064a4d40f51f0c4989c5a27cb7b62c3d02b923f9fae897",
       "r/alert-dialog.json": "bf8434aaf3c2767efbe881ca0d7a8f68def8477bc3b0806118a7b22b86dbe145",
       "r/alert.json": "fd525b54c27e3ee9207c323d8375f6c18f599a870fe7f58f92243f0e9fc198d8",
       "r/app-html-head.json": "c47e72f9b9abbfa3bce4e893ebdd038e09e28e29a044cd84dcbbcf89ca1f665f",
-      "r/app-shell.json": "62be85d03e136ef5818652117d02027245b64c6d05823e4180360f55d96edde4",
+      "r/app-shell.json": "7e0c323f7cf7ad220e4bfd4269b271683da3bcfac251330d908c5bd2fa077694",
       "r/app-switcher.json": "79cf486c87d270a1490887812c084fc896ffc5fc1696b29ed51e6221f9d0d96b",
       "r/app-tile-grid.json": "a5c87d161b924b430944c1fe47375e67c6374177002715351b1ee276ee1338e3",
       "r/aspect-ratio.json": "8703089408eb43664ebb11e1f01d2c38362832f16ff2d32344725e5fb097e654",
@@ -189,7 +189,7 @@
       "r/filter-builder.json": "e446dd769f4dad3c74b9c33b5ba334b9d5633e0fd36c4be9a1fe41b4f8d5b28c",
       "r/filter-core.json": "7142a80341448810ac97457cb37cc19f8580161cb3aaa1b379e61cfab5a6dabb",
       "r/filter-row.json": "2262c239839c21faee6821dcf38fdbdb9b92ca4f919a435879cf1cd70d094ec2",
-      "r/focus-back.json": "f96209b75b3d644d977d38c94b1196e3dee098b92e25daa4836b7261153f48d0",
+      "r/focus-back.json": "ccb0f5c2b2caa5cb83a07dbd9230c8cffa154dbbd300eb5865dd19023cd9c6e6",
       "r/font-aspekta.json": "7911b3e8eb05e0886d42055ee5c5ba0ce8a963b1cf372afe2148ecc513284793",
       "r/font-preference.json": "c90e39661df566c62ef521b2261df03e8bac323413025c84ad748a8701c626f5",
       "r/graph-3d-core.json": "ba2224f6d682df921f82c33845669637dbbcd43a8c7a07d550f3b58fbb014fa0",
