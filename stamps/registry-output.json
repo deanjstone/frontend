@@ -7,7 +7,7 @@
     }
   },
   "input": {
-    "hash": "6baf59f9d70dca3827e074c4e2a05ab25087e0bb9b90e84be4b364fb52bff601",
+    "hash": "222ac438c18045c6d524a8bb7a436cd694dbbdca001054d19a6e9c970c8d5032",
     "files": {
       "registry.json": "67aeebe06302ebef14d7927aaabdf14e8226dfd31f092e4b1aa97c6a022a8bad",
       "registry/app-html-head/app-html-head.html": "d0a957059db004b4926d8aea3d7cfa4ff71912d6af71da2132971b449b6d8fa6",
@@ -26,7 +26,7 @@
       "registry/base-nova/blocks/page-header.tsx": "3cedcc29239903ada209866d67f6d28177f703b1e226c2d7ef44bce89134149c",
       "registry/base-nova/blocks/settings-page.tsx": "f0adab1d0a81baa00fd87a35eef762e73465413036e446bd50c8e8147c08edc5",
       "registry/base-nova/blocks/status-strip.tsx": "705bbc3785b048ec512eb031758e759084c3ab4a9fba6b47dd8655c9812c5cb7",
-      "registry/base-nova/blocks/swipe-actions.tsx": "f89bfc3f38b8ef9011ebe0606882f697dd4368d0377c524552b0e505aea2e7b7",
+      "registry/base-nova/blocks/swipe-actions.tsx": "0fc41737b9db342b3c0d777d65383cbd731b9754b806ee0fd61366a5840f6b11",
       "registry/base-nova/hooks/use-display-settings.ts": "55f8c42656eb6632f11f2e9c773b787c2f5c5613cd4137bedbea2cc9edf6f6c2",
       "registry/base-nova/hooks/use-filter-state.ts": "32b12c067a87357553ffffd4719885deb80c321b957fa1057f8df9b958ad0a81",
       "registry/base-nova/hooks/use-font-preference.ts": "2829f03370744ef6b66bca6d8dbc46b5a1cfae0aca9ce6c56390959eb0039cf7",
@@ -146,7 +146,7 @@
     }
   },
   "output": {
-    "hash": "7fc0f32ea2bfee5870a0d5690232ddc698c40a52459235e52412902a924e46a3",
+    "hash": "5cd6c56f7d45397154850b0cad4cb26c55036d6ee16b69285819cf8622c2d06f",
     "files": {
       "r/accordion.json": "520dc8d11031fbc0f6064a4d40f51f0c4989c5a27cb7b62c3d02b923f9fae897",
       "r/alert-dialog.json": "bf8434aaf3c2767efbe881ca0d7a8f68def8477bc3b0806118a7b22b86dbe145",
@@ -251,7 +251,7 @@
       "r/spinner.json": "00648ee80b703bdc8ba8e862fc2e6dc3422a042f0c48cb74d5f2904a2aba30c4",
       "r/stat-tile.json": "16d177c315974958bd8302a83b1bf35368681dbe5df195f1f2edd5363de79605",
       "r/status-strip.json": "43ef1184cbb8476c69effeea8253c14a9f1586527c0c5af7547c886cb0f40143",
-      "r/swipe-actions.json": "88041f68c20bc141bbf0b892768b09f00df3ddf4cd606fb3fc4b1c055e52fc2b",
+      "r/swipe-actions.json": "0bfa1ae472341866e0934b5a734e7ca8cd3984470a275142ada863bb0f4a705b",
       "r/switch.json": "05c433d2f71c81acd97b17ec03098c6721ff95f93da03bcf9c0b3b834ec8d2ea",
       "r/table.json": "052ea030651897ba2733b72210d567c38bc53421df237d1355dc9d42e289c77f",
       "r/tabs.json": "fe9abe1348669cb77b4e7c4df2fb1b92fa4dd8c5f6cdd94f6e594cc126e5c061",
