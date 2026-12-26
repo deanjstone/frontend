@@ -219,10 +219,13 @@ describe("AppShell", () => {
       expect(fill.className).toContain("pointer-events-none")
     })
 
-    it("keeps the header one gutter below the safe-area inset", () => {
+    it("starts the header at the strip's bottom, so the strip never covers it", () => {
       const { container } = render(<AppShell appName="Reader" sections={four}>x</AppShell>)
 
-      expect(header(container).parentElement!.className).toContain("pt-[calc(env(safe-area-inset-top)+0.5rem)]")
+      const fill = container.querySelector<HTMLElement>("[data-slot=app-shell-status-fill]")!
+      const top = header(container).parentElement!
+      const fillHeight = fill.className.match(/h-\[(calc\([^\]]+\))\]/)![1]
+      expect(top.className).toContain(`pt-[${fillHeight}]`)
     })
 
     it("opens the app switcher from the app name", () => {
@@ -349,7 +352,7 @@ describe("AppShell", () => {
       const { container } = render(<AppShell appName="Reader" sections={four}>x</AppShell>)
 
       const className = root(container).className
-      expect(className).toContain("[--shell-top:calc(var(--safe-t)_+_min(4rem,96px))]")
+      expect(className).toContain("[--shell-top:calc(var(--safe-t)_+_min(4.25rem,102px))]")
       expect(className).toContain("[--shell-bottom:calc(var(--edge-b)_+_min(3.75rem,90px))]")
       expect(root(container).style.getPropertyValue("--shell-top")).toBe("")
     })
@@ -1096,7 +1099,7 @@ describe("AppShell", () => {
 
       const className = screen.getByRole("link", { name: "Back" }).parentElement!.className
       expect(className).toContain("fixed")
-      expect(className).toContain("top-[max(1rem,var(--safe-t))]")
+      expect(className).toContain("top-[max(1rem,calc(var(--safe-t)+max(0.75rem,12px)))]")
       expect(className).toContain("left-[max(1rem,var(--safe-l))]")
     })
 
@@ -1130,14 +1133,15 @@ describe("AppShell", () => {
     })
 
     // No header means nothing else keeps the page out of the status-bar inset, the island and the
-    // back control, so the main column does (the geometry gate caught this, #143).
+    // back control, so the main column does (the geometry gate caught this, #143). The status fill
+    // still covers the inset, so the page and back control start at or below the strip's bottom.
     it("starts the page below the inset, and below the back control when there is one", () => {
       focus({ back: { href: "/inbox" } })
-      expect(screen.getByRole("main").className).toContain("pt-[calc(max(1rem,var(--safe-t))+min(3.25rem,78px))]")
+      expect(screen.getByRole("main").className).toContain("pt-[calc(max(1rem,calc(var(--safe-t)+max(0.75rem,12px)))+min(3.25rem,78px))]")
       cleanup()
 
       focus()
-      expect(screen.getByRole("main").className).toContain("pt-[max(1rem,var(--safe-t))]")
+      expect(screen.getByRole("main").className).toContain("pt-[max(1rem,calc(var(--safe-t)+max(0.75rem,12px)))]")
     })
 
     it("falls back to no top chrome and the bottom edge alone", () => {
@@ -1379,7 +1383,7 @@ describe("AppShell", () => {
 
       const className = rail(container).className
       expect(className).toContain(`${R}left-[var(--edge-x)]`)
-      expect(className).toContain(`${R}top-[max(0.5rem,var(--safe-t))]`)
+      expect(className).toContain(`${R}top-[max(0.5rem,calc(var(--safe-t)+max(0.75rem,12px)))]`)
       expect(className).toContain(`${R}bottom-[var(--edge-b)]`)
     })
 

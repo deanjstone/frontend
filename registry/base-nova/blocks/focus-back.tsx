@@ -43,7 +43,7 @@ function FocusBack({ href, onBack, label = "Back", renderLink = renderAnchor, re
     <div
       ref={ref}
       data-slot={dataSlot}
-      className="fixed top-[max(1rem,var(--safe-t))] left-[max(1rem,var(--safe-l))] z-50"
+      className="fixed top-[max(1rem,calc(var(--safe-t)+max(0.75rem,12px)))] left-[max(1rem,var(--safe-l))] z-50"
     >
       {href !== undefined ? (
         renderLink({

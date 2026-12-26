@@ -93,7 +93,7 @@ describe("FocusBack", () => {
       const className = container.querySelector<HTMLElement>("[data-slot=focus-back]")!.className
 
       expect(className).toContain("z-50")
-      expect(className).toContain("top-[max(1rem,var(--safe-t))]")
+      expect(className).toContain("top-[max(1rem,calc(var(--safe-t)+max(0.75rem,12px)))]")
       expect(className).toContain("left-[max(1rem,var(--safe-l))]")
     })
 

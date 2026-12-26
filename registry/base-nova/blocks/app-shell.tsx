@@ -133,7 +133,7 @@ const workspaceFallback = (showTabBar: boolean, focus: boolean) =>
   focus
     ? "[--shell-top:0px] [--shell-bottom:var(--edge-b)] [--shell-bar:var(--edge-b)] [--shell-banner:0px] [--shell-workspace:calc(100dvh_-_var(--shell-top)_-_var(--shell-bottom))]"
     : cn(
-        "[--shell-top:calc(var(--safe-t)_+_min(4rem,96px))] [--shell-banner:0px] [--shell-workspace:calc(100dvh_-_var(--shell-top)_-_var(--shell-bottom))] lg:[--shell-bottom:0px] lg:[--shell-bar:0px]",
+        "[--shell-top:calc(var(--safe-t)_+_min(4.25rem,102px))] [--shell-banner:0px] [--shell-workspace:calc(100dvh_-_var(--shell-top)_-_var(--shell-bottom))] lg:[--shell-bottom:0px] lg:[--shell-bar:0px]",
         showTabBar
           ? "[--shell-bottom:calc(var(--edge-b)_+_min(3.75rem,90px))] [--shell-bar:calc(var(--edge-b)_+_min(3.75rem,90px))] [@media(orientation:landscape)_and_(max-height:500px)]:[--shell-bottom:var(--edge-b)] [@media(orientation:landscape)_and_(max-height:500px)]:[--shell-bar:var(--edge-b)]"
           : "[--shell-bottom:var(--edge-b)] [--shell-bar:var(--edge-b)]"
@@ -486,7 +486,7 @@ function AppShell({
             data-slot="app-shell-top"
             data-hidden={headerHidden ? "true" : undefined}
             className={cn(
-              "pointer-events-none sticky top-0 z-30 max-md:bg-background max-md:after:pointer-events-none max-md:after:absolute max-md:after:inset-x-0 max-md:after:top-full max-md:after:h-4 max-md:after:bg-[linear-gradient(to_bottom,var(--background),transparent)][@media(orientation:landscape)_and_(max-height:500px)]:static transition-transform duration-200 data-[hidden=true]:-translate-y-full focus-within:translate-y-0 motion-reduce:transition-none pr-[max(0.5rem,var(--safe-r))] pl-[max(0.5rem,var(--safe-l))] pt-[calc(env(safe-area-inset-top)+0.5rem)] pb-2",
+              "pointer-events-none sticky top-0 z-30 max-md:bg-background max-md:after:pointer-events-none max-md:after:absolute max-md:after:inset-x-0 max-md:after:top-full max-md:after:h-4 max-md:after:bg-[linear-gradient(to_bottom,var(--background),transparent)][@media(orientation:landscape)_and_(max-height:500px)]:static transition-transform duration-200 data-[hidden=true]:-translate-y-full focus-within:translate-y-0 motion-reduce:transition-none pr-[max(0.5rem,var(--safe-r))] pl-[max(0.5rem,var(--safe-l))] pt-[calc(env(safe-area-inset-top)+max(0.75rem,12px))] pb-2",
               showTabBar && "[@media(orientation:landscape)_and_(max-height:500px)]:pl-[calc(var(--edge-x)+4rem)]"
             )}
           >
@@ -554,7 +554,7 @@ function AppShell({
             dockedAction ? "mb-[calc(var(--shell-banner)+var(--shell-action,0px))]" : "mb-(--shell-banner)",
             "mx-auto flex w-full max-w-5xl flex-1 flex-col px-edge lg:px-6",
             focus
-              ? cn("pb-edge", back ? "pt-[calc(max(1rem,var(--safe-t))+min(3.25rem,78px))]" : "pt-[max(1rem,var(--safe-t))]")
+              ? cn("pb-edge", back ? "pt-[calc(max(1rem,calc(var(--safe-t)+max(0.75rem,12px)))+min(3.25rem,78px))]" : "pt-[max(1rem,calc(var(--safe-t)+max(0.75rem,12px)))]")
               : cn("pt-2 lg:pb-6 [@media(orientation:landscape)_and_(max-height:500px)]:pb-edge", showTabBar ? "pb-[calc(6rem+var(--edge-b))] [@media(orientation:landscape)_and_(max-height:500px)]:pl-[calc(var(--edge-x)+4.5rem)]" : "pb-edge")
           )}
         >
@@ -609,7 +609,7 @@ function AppShell({
           aria-label="Sections"
           className={cn(
             glassBar,
-            "@container/tabbar fixed right-[max(1.3rem,env(safe-area-inset-right))] bottom-[max(0.5rem,calc(env(safe-area-inset-bottom)-12px))] left-[max(1.3rem,env(safe-area-inset-left))] z-30 flex items-stretch gap-1 rounded-[2rem] p-1 lg:hidden [@media(orientation:landscape)_and_(max-height:500px)]:top-[max(0.5rem,var(--safe-t))] [@media(orientation:landscape)_and_(max-height:500px)]:right-auto [@media(orientation:landscape)_and_(max-height:500px)]:bottom-[var(--edge-b)] [@media(orientation:landscape)_and_(max-height:500px)]:left-[var(--edge-x)] [@media(orientation:landscape)_and_(max-height:500px)]:w-14 [@media(orientation:landscape)_and_(max-height:500px)]:flex-col [@media(orientation:landscape)_and_(max-height:500px)]:overflow-y-auto [@media(orientation:landscape)_and_(max-height:500px)]:rounded-2xl"
+            "@container/tabbar fixed right-[max(1.3rem,env(safe-area-inset-right))] bottom-[max(0.5rem,calc(env(safe-area-inset-bottom)-12px))] left-[max(1.3rem,env(safe-area-inset-left))] z-30 flex items-stretch gap-1 rounded-[2rem] p-1 lg:hidden [@media(orientation:landscape)_and_(max-height:500px)]:top-[max(0.5rem,calc(var(--safe-t)+max(0.75rem,12px)))] [@media(orientation:landscape)_and_(max-height:500px)]:right-auto [@media(orientation:landscape)_and_(max-height:500px)]:bottom-[var(--edge-b)] [@media(orientation:landscape)_and_(max-height:500px)]:left-[var(--edge-x)] [@media(orientation:landscape)_and_(max-height:500px)]:w-14 [@media(orientation:landscape)_and_(max-height:500px)]:flex-col [@media(orientation:landscape)_and_(max-height:500px)]:overflow-y-auto [@media(orientation:landscape)_and_(max-height:500px)]:rounded-2xl"
           )}
         >
           {tabs.map((entry) => (
