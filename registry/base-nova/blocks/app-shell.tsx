@@ -492,7 +492,7 @@ function AppShell({
           >
             <header
               data-slot="app-shell-header"
-              className={cn(glassBar, "pointer-events-auto flex min-h-[min(3rem,72px)] items-center gap-1 rounded-xl px-2")}
+              className={cn(glassBar, "pointer-events-auto relative z-10 flex min-h-[min(3rem,72px)] items-center gap-1 rounded-xl px-2")}
             >
               {back
                 ? renderLink({
