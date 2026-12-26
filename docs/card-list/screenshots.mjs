@@ -10,7 +10,8 @@
 //   - swipe actions (frontend#316): one button per action sits behind the cards, a keyboard Tab
 //     onto one reveals its panel, a full swipe runs its handler once and springs home, and a
 //     mostly-vertical drag never moves the card (the page keeps the scroll)
-//   - the compact form (frontend#316): one row, the title and the branch cut off with an ellipsis
+//   - the compact form (frontend#316): below sm the title stacks above the details and wraps uncut and
+//     is at least as wide as the details box; from sm one row, the details cut off first, the title never
 // Writes docs/assets/card-list-<width>-<theme>.png plus card-list-before-<width>-light.png, the
 // single-row list the cards replace. Exits non-zero if a check fails.
 //
@@ -81,7 +82,9 @@ const measure = () => {
     compactCount: compact.length,
     compactRows: compact.map((card) => card.querySelectorAll('[data-slot="card-list-item-row"]').length),
     compactTitleLines: compactTitle ? Math.round(compactTitle.getBoundingClientRect().height / parseFloat(getComputedStyle(compactTitle).lineHeight)) : 0,
-    compactTitleCut: compactTitle ? compactTitle.scrollWidth > compactTitle.clientWidth + 1 : true,
+    compactTitleCut: compactTitle ? compactTitle.scrollWidth > compactTitle.clientWidth + 1 || getComputedStyle(compactTitle).textOverflow === "ellipsis" : true,
+    compactTitleWidth: compactTitle ? compactTitle.getBoundingClientRect().width : 0,
+    compactDetailsWidth: compactTitle ? compactTitle.closest('[data-slot="card-list-item-row"]').querySelector('[data-slot="card-list-item-details"]').getBoundingClientRect().width : 0,
   }
 }
 
@@ -172,8 +175,13 @@ try {
       await page.evaluate(() => document.activeElement && document.activeElement.blur())
       record(`${label}: focusing an action reveals it, blur springs home`, revealed === "translateX(80px)" && (await cardTransform(page, 0)) === "", `revealed ${revealed}`)
 
-      // Compact form (frontend#316): one row per card, the title and branch cut off, nothing wraps.
-      record(`${label}: compact is one row that cuts off`, m.compactCount === 2 && m.compactRows.every((rows) => rows === 1) && m.compactTitleLines === 1 && m.compactTitleCut, `${m.compactCount} cards, title ${m.compactTitleLines} line${m.compactTitleLines === 1 ? "" : "s"}`)
+      // Compact form (frontend#316, title wrap fix frontend#23): phone widths stack the title above the details
+      // and the title wraps uncut and is at least as wide as the details; wider views keep one row.
+      if (viewport.width < 640) {
+        record(`${label}: compact title wraps uncut, at least as wide as its details`, m.compactCount === 2 && !m.compactTitleCut && m.compactTitleWidth >= m.compactDetailsWidth, `title ${m.compactTitleWidth.toFixed(0)}px, details ${m.compactDetailsWidth.toFixed(0)}px`)
+      } else {
+        record(`${label}: compact is one row, details cut off first`, m.compactCount === 2 && m.compactRows.every((rows) => rows === 1) && m.compactTitleLines === 1 && !m.compactTitleCut, `${m.compactCount} cards, title ${m.compactTitleLines} line${m.compactTitleLines === 1 ? "" : "s"}`)
+      }
 
       await page.screenshot({ path: path.join(assets, `card-list-${viewport.width}-${theme}.png`), fullPage: true })
       await context.close()

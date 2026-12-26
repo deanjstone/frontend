@@ -1202,7 +1202,7 @@ a new one anywhere else fails the test.
 | `blocks/app-shell.tsx` | 2 | Tab bar labels and the More tab: one-line navigation, icon-only past 200% |
 | `blocks/app-switcher.tsx` | 4 | The app name in the header and the trigger, and each app's name and description in the switcher menu |
 | `blocks/filter-builder.tsx` | 2 | The value button's summary (a select trigger) and an active-filter chip's label (a fixed-height button) |
-| `blocks/card-list.tsx` | 2 | The compact form's single line (issue 316): an opt-in dense row where the title and the branch cut off with an ellipsis; the default two-row card wraps in full |
+| `blocks/card-list.tsx` | 2 | The compact form (issue 316, title fix frontend#23): an opt-in dense card. Below `sm` the title stacks above the details and wraps in full; from `sm` the title and details share one line, and the details (the branch) cut off with an ellipsis first. The title is never cut off. The default two-row card wraps in full |
 | `blocks/app-tile-grid.tsx` | 1 | Each tile's description is clamped to two lines so tiles in a row are the same height (issue 318); the name wraps in full |
 | `blocks/filter-row.tsx` | 1 | The active search chip's label (a fixed-height button) |
 | `ui/code-block.tsx` | 1 | The header title: the one-line chrome bar above the code, beside its action buttons |
