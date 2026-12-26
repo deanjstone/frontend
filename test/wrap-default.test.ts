@@ -27,7 +27,7 @@ const KEPT: Record<string, { count: number; why: string }> = {
   "blocks/app-shell.tsx": { count: 3, why: "tab bar labels and the More tab (one-line navigation, icon-only past 200%), and the phone header's page title: a one-line chrome bar beside its controls" },
   "blocks/app-switcher.tsx": { count: 4, why: "the app name in the header, the trigger and each app's name and description in the switcher menu" },
   "blocks/filter-builder.tsx": { count: 2, why: "the value button's summary (a select trigger) and the active-filter chip's label (a fixed-height button)" },
-  "blocks/card-list.tsx": { count: 2, why: "the compact form's single line (frontend#316): an opt-in dense row where the title and the branch cut off with an ellipsis; the default two-row card wraps in full" },
+  "blocks/card-list.tsx": { count: 1, why: "the compact form's branch (frontend#316, frontend#23): the details line of an opt-in dense card cuts off with an ellipsis first; the title and the default two-row card wrap in full" },
   "blocks/app-tile-grid.tsx": { count: 1, why: "each tile's description is clamped to two lines so tiles in a row are the same height (frontend#318)" },
   "blocks/filter-row.tsx": { count: 1, why: "the active search chip's label (a fixed-height button)" },
   "ui/code-block.tsx": { count: 1, why: "the header's title: the one-line chrome bar above the code, beside its action buttons" },
