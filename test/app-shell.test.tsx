@@ -1021,6 +1021,14 @@ describe("AppShell", () => {
 
       expect(header(container).parentElement!.className).toContain("max-md:after:pointer-events-none")
     })
+
+    it("paints the header and its shadow above the fade, so the shadow runs out smoothly", () => {
+      const { container } = render(<AppShell appName="Reader" sections={four}>x</AppShell>)
+
+      const className = header(container).className
+      expect(className).toContain("relative")
+      expect(className).toContain("z-10")
+    })
   })
 
   describe("sidebar", () => {
