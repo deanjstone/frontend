@@ -99,32 +99,41 @@ type CardListItemProps = Omit<useRender.ComponentProps<"div">, "title"> & {
 function CardListItem({ title, status, branch, check, time, active = false, compact = false, swipe, className, render, ...props }: CardListItemProps) {
   const hasDetails = status != null || branch != null || check != null || time != null
 
+  // Below `sm` the title stacks above the details; from `sm` they sit side by side. The title wraps and is
+  // never cut off; the details line is the part that truncates.
   const content = compact ? (
     <span
       data-slot="card-list-item-row"
-      className="flex min-w-0 items-center gap-x-2 text-xs text-muted-foreground"
+      className="flex w-full min-w-0 flex-col items-start gap-y-0.5 text-xs text-muted-foreground sm:flex-row sm:items-center sm:gap-x-2 sm:gap-y-0"
     >
-      <span data-slot="card-list-item-title" className="min-w-0 flex-1 truncate text-sm font-medium text-card-foreground">
+      <span
+        data-slot="card-list-item-title"
+        className="w-full min-w-0 wrap-anywhere text-sm font-medium text-card-foreground sm:w-auto sm:flex-1"
+      >
         {title}
       </span>
-      {status != null ? (
-        <span data-slot="card-list-item-status" className="shrink-0">
-          {status}
-        </span>
-      ) : null}
-      {branch != null ? (
-        <span data-slot="card-list-item-branch" className="min-w-0 truncate font-mono">
-          {branch}
-        </span>
-      ) : null}
-      {check != null ? (
-        <span data-slot="card-list-item-check" className="shrink-0">
-          {check}
-        </span>
-      ) : null}
-      {time != null ? (
-        <span data-slot="card-list-item-time" className="ml-auto shrink-0 tabular-nums">
-          {time}
+      {hasDetails ? (
+        <span data-slot="card-list-item-details" className="flex w-full min-w-0 items-center gap-x-2 sm:w-auto sm:max-w-[50%] sm:shrink">
+          {status != null ? (
+            <span data-slot="card-list-item-status" className="shrink-0">
+              {status}
+            </span>
+          ) : null}
+          {branch != null ? (
+            <span data-slot="card-list-item-branch" className="min-w-0 truncate">
+              {branch}
+            </span>
+          ) : null}
+          {check != null ? (
+            <span data-slot="card-list-item-check" className="shrink-0">
+              {check}
+            </span>
+          ) : null}
+          {time != null ? (
+            <span data-slot="card-list-item-time" className="ml-auto shrink-0 tabular-nums">
+              {time}
+            </span>
+          ) : null}
         </span>
       ) : null}
     </span>
